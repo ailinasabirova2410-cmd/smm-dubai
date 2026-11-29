@@ -706,7 +706,7 @@ collections:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
               - name: w1
-                label: "Кейс 1 — Цветочный бренд"
+                label: "Кейс 1 — Цветочный бутик"
                 widget: object
                 collapsed: true
                 fields:
@@ -740,14 +740,20 @@ collections:
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
-                  - name: "r1c"
-                    label: "r1c"
+                  - name: "f1"
+                    label: "f1"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
-                  - name: "note"
-                    label: "note"
+                  - name: "f2"
+                    label: "f2"
+                    widget: object
+                    fields:
+                      - { name: ru, label: "RU", widget: string }
+                      - { name: en, label: "EN", widget: string }
+                  - name: "f3"
+                    label: "f3"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
@@ -1056,7 +1062,9 @@ collections:
             fields:
               - { name: hero, label: "Портрет на главном экране", widget: image, allow_multiple: false }
               - { name: photo, label: "Фото «Обо мне»", widget: image, allow_multiple: false }
-              - { name: buketi, label: "Кейс 1 — цветочный бренд", widget: image, allow_multiple: false }
+              - { name: flo1, label: "Кейс 1 — лукбук, кадр 1", widget: image, allow_multiple: false }
+              - { name: flo2, label: "Кейс 1 — лукбук, кадр 2 (центр)", widget: image, allow_multiple: false }
+              - { name: flo3, label: "Кейс 1 — лукбук, кадр 3", widget: image, allow_multiple: false }
               - { name: shef, label: "Кейс 2 — юрист", widget: image, allow_multiple: false }
               - { name: proffer, label: "Кейс 3 — Proffer", widget: image, allow_multiple: false }
               - { name: etagi, label: "Кейс 4 — Etagi", widget: image, allow_multiple: false }

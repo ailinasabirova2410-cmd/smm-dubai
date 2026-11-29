@@ -432,32 +432,36 @@
     },
     "w1": {
       "tag": {
-        "ru": "Цветочный бренд · Дубай",
-        "en": "Flower brand · Dubai"
+        "ru": "Цветочный бутик · премиум-сегмент",
+        "en": "Flower boutique · premium segment"
       },
       "h": {
         "ru": "Один Reel. Половина аккаунта.",
         "en": "One Reel. Half the Account."
       },
       "l1": {
-        "ru": "Пересобрала визуальную концепцию в единый премиальный стиль",
-        "en": "Rebuilt the visual concept into one cohesive premium style"
+        "ru": "Пересобрала ленту как сезонный лукбук: одна палитра, один свет, одна рука",
+        "en": "Recast the feed as a seasonal lookbook: one palette, one light, one hand"
       },
       "l2": {
-        "ru": "Подбирала моделей для съёмок и строила контент вокруг ивентов бренда",
-        "en": "Cast models for shoots and built content around brand events"
+        "ru": "Кастинг моделей, стилистика и режиссура съёмок вокруг ивентов бутика",
+        "en": "Casting, styling and shoot direction around the boutique's own occasions"
       },
       "l3": {
-        "ru": "Reels под ключ: от идеи и сценария до монтажа",
-        "en": "Handled Reels end to end, from concept and script to edit"
+        "ru": "Reels под ключ: идея, сценарий, съёмка, монтаж",
+        "en": "Reels end to end: concept, script, shoot, edit"
       },
-      "r1c": {
+      "f1": {
         "ru": "органических просмотров",
         "en": "organic views"
       },
-      "note": {
-        "ru": "2,400 → 4,439 подписчиков: +2,000 с одного Reel",
-        "en": "2,400 → 4,439 followers: +2,000 from a single Reel"
+      "f2": {
+        "ru": "подписчиков",
+        "en": "followers"
+      },
+      "f3": {
+        "ru": "с одного Reel",
+        "en": "from one Reel"
       }
     },
     "w2": {
@@ -652,7 +656,9 @@
   "images": {
     "hero": "img/hero-v2.jpg",
     "photo": "img/photo-v2.jpg",
-    "buketi": "img/buketi.jpg",
+    "flo1": "img/floberry-1.jpg",
+    "flo2": "img/floberry-2.jpg",
+    "flo3": "img/floberry-3.jpg",
     "shef": "img/shef.jpg",
     "proffer": "img/proffer.jpg",
     "etagi": "img/etagi.jpg",

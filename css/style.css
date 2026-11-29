@@ -108,7 +108,7 @@ h1 .on,h2 .on{font-style:italic;color:var(--rose);font-weight:400}
 /* cases — editorial rows */
 .cases{display:flex;flex-direction:column;margin-top:44px}
 .case{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);padding:clamp(36px,5vw,56px) 0;border-top:1px solid var(--line);align-items:center}
-.case:nth-child(even) .case-media{order:2}
+.case:nth-child(even) > .case-media,.case:nth-child(even) > .triptych{order:2}
 .case-media{border-radius:14px;overflow:hidden;display:block;padding:0;position:relative;border:1px solid var(--line)}
 .case-media img{width:100%;transition:transform .35s ease}
 .case-media:hover img{transform:scale(1.02)}
@@ -125,6 +125,18 @@ h1 .on,h2 .on{font-style:italic;color:var(--rose);font-weight:400}
 .ba small{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ivory-dim);flex-basis:100%}
 
 .ba-note{font-family:var(--display);font-style:italic;font-size:19px;color:var(--rose);margin-top:10px;line-height:1.4}
+
+/* lookbook: three frames instead of a profile screenshot, centre panel taller */
+.triptych{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;align-items:center}
+.triptych .case-media{border-radius:10px}
+.triptych .case-media img{display:block;width:100%;height:100%;aspect-ratio:3/4;object-fit:cover}
+.triptych .case-media:nth-child(2) img{aspect-ratio:3/4.7}
+
+/* case figures in small mono caps, no display-size numbers */
+.figures{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 20px;padding-top:16px;border-top:1px solid var(--line);font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.figures span{display:inline-flex;align-items:baseline;gap:8px}
+.figures b{font-weight:500;color:var(--champagne);font-variant-numeric:tabular-nums}
+.figures i{font-style:normal;color:var(--ivory-dim)}
 
 /* reels phone fan */
 .reels-fan{display:flex;align-items:center;justify-content:center;padding:10px 0}
