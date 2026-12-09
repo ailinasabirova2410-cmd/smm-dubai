@@ -293,6 +293,12 @@ collections:
                 widget: object
                 collapsed: true
                 fields:
+                  - name: "pain"
+                    label: "pain (боль клиента)"
+                    widget: object
+                    fields:
+                      - { name: ru, label: "RU", widget: string }
+                      - { name: en, label: "EN", widget: string }
                   - name: "f0"
                     label: "f0"
                     widget: object
@@ -334,6 +340,12 @@ collections:
                 widget: object
                 collapsed: true
                 fields:
+                  - name: "pain"
+                    label: "pain (боль клиента)"
+                    widget: object
+                    fields:
+                      - { name: ru, label: "RU", widget: string }
+                      - { name: en, label: "EN", widget: string }
                   - name: "f0"
                     label: "f0"
                     widget: object
@@ -710,6 +722,12 @@ collections:
                 widget: object
                 collapsed: true
                 fields:
+                  - name: "pain"
+                    label: "pain (боль клиента)"
+                    widget: object
+                    fields:
+                      - { name: ru, label: "RU", widget: string }
+                      - { name: en, label: "EN", widget: string }
                   - name: "tag"
                     label: "tag"
                     widget: object
@@ -763,6 +781,12 @@ collections:
                 widget: object
                 collapsed: true
                 fields:
+                  - name: "pain"
+                    label: "pain"
+                    widget: object
+                    fields:
+                      - { name: ru, label: "RU", widget: string }
+                      - { name: en, label: "EN", widget: string }
                   - name: "tag"
                     label: "tag"
                     widget: object
@@ -793,8 +817,8 @@ collections:
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
-                  - name: "r1c"
-                    label: "r1c"
+                  - name: "f1"
+                    label: "f1"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
@@ -810,6 +834,12 @@ collections:
                 widget: object
                 collapsed: true
                 fields:
+                  - name: "pain"
+                    label: "pain (боль клиента)"
+                    widget: object
+                    fields:
+                      - { name: ru, label: "RU", widget: string }
+                      - { name: en, label: "EN", widget: string }
                   - name: "tag"
                     label: "tag"
                     widget: object
@@ -875,6 +905,12 @@ collections:
                 widget: object
                 collapsed: true
                 fields:
+                  - name: "pain"
+                    label: "pain (боль клиента)"
+                    widget: object
+                    fields:
+                      - { name: ru, label: "RU", widget: string }
+                      - { name: en, label: "EN", widget: string }
                   - name: "tag"
                     label: "tag"
                     widget: object
@@ -922,6 +958,12 @@ collections:
                 widget: object
                 collapsed: true
                 fields:
+                  - name: "pain"
+                    label: "pain (боль клиента)"
+                    widget: object
+                    fields:
+                      - { name: ru, label: "RU", widget: string }
+                      - { name: en, label: "EN", widget: string }
                   - name: "tag"
                     label: "tag"
                     widget: object
@@ -1065,7 +1107,7 @@ collections:
               - { name: flo1, label: "Кейс 1 — лукбук, кадр 1", widget: image, allow_multiple: false }
               - { name: flo2, label: "Кейс 1 — лукбук, кадр 2 (центр)", widget: image, allow_multiple: false }
               - { name: flo3, label: "Кейс 1 — лукбук, кадр 3", widget: image, allow_multiple: false }
-              - { name: shef, label: "Кейс 2 — юрист", widget: image, allow_multiple: false }
+              - { name: lawyer, label: "Кейс 2 — юрист", widget: image, allow_multiple: false }
               - { name: proffer, label: "Кейс 3 — Proffer", widget: image, allow_multiple: false }
               - { name: etagi, label: "Кейс 4 — Etagi", widget: image, allow_multiple: false }
               - { name: food, label: "Кейс 5 — доставка еды", widget: image, allow_multiple: false }

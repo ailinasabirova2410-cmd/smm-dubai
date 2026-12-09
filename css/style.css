@@ -132,6 +132,9 @@ h1 .on,h2 .on{font-style:italic;color:var(--rose);font-weight:400}
 .triptych .case-media img{display:block;width:100%;height:100%;aspect-ratio:3/4;object-fit:cover}
 .triptych .case-media:nth-child(2) img{aspect-ratio:3/4.7}
 
+/* the client's own words: the problem each case answers */
+.pain{font-family:var(--display);font-style:italic;font-size:clamp(18px,1.7vw,21px);line-height:1.35;color:var(--rose);margin-bottom:14px;padding-left:16px;border-left:2px solid rgba(214,168,180,.5)}
+
 /* case figures in small mono caps, no display-size numbers */
 .figures{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 20px;padding-top:16px;border-top:1px solid var(--line);font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
 .figures span{display:inline-flex;align-items:baseline;gap:8px}
@@ -194,11 +197,11 @@ h1 .on,h2 .on{font-style:italic;color:var(--rose);font-weight:400}
 .plan.hot{background:var(--ivory);color:var(--ink);border-color:var(--ivory)}
 .plan .pill{position:absolute;top:-13px;left:28px;background:var(--champagne);color:var(--ink);font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:5px 14px}
 .plan h3{font-size:28px}
+.plan .pain{font-size:17px;margin-bottom:0}
+.plan.hot .pain{color:#B98795;border-left-color:rgba(185,135,149,.55)}
 .plan .for{font-size:14px;color:var(--ivory-dim);min-height:3.6em}
 .plan.hot .for{color:var(--ink-dim)}
 .price-box{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
-.price-old{font-family:var(--display);font-size:18px;color:var(--ivory-dim);text-decoration:line-through}
-.plan.hot .price-old{color:var(--ink-dim)}
 .price-new{font-family:var(--display);font-weight:600;font-size:clamp(30px,3vw,42px);color:var(--champagne);font-variant-numeric:tabular-nums}
 .plan.hot .price-new{color:#1F2B48}
 .price-per{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ivory-dim)}

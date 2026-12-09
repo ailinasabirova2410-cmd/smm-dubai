@@ -165,66 +165,82 @@
       }
     },
     "p1": {
+      "pain": {
+        "ru": "«Я не знаю, что снимать»",
+        "en": "“I don’t know what to post.”"
+      },
       "f0": {
-        "ru": "Площадки: Instagram / TikTok / LinkedIn",
-        "en": "Platforms: Instagram / TikTok / LinkedIn"
+        "ru": "15 отредактированных видеороликов в месяц",
+        "en": "15 edited videos a month"
       },
       "f1": {
+        "ru": "Контент-план на месяц: рубрики, темы, форматы",
+        "en": "A monthly content plan: pillars, topics, formats"
+      },
+      "f2": {
+        "ru": "Концепции, сценарии, референсы и ТЗ для съёмки",
+        "en": "Concepts, scripts, references and production briefs"
+      },
+      "f3": {
+        "ru": "Виральные и продающие механики внутри рубрик",
+        "en": "Viral and sales-driven mechanics inside each format"
+      },
+      "f4": {
         "ru": "AI-инструменты и автоматизация контент-процессов",
         "en": "AI tools and content process automation"
       },
-      "f2": {
-        "ru": "Контент-пиллары, рубрики, виральные и продающие механики",
-        "en": "Content pillars, recurring formats, viral and sales-driven mechanics"
-      },
-      "f3": {
-        "ru": "Концепции, сценарии, референсы и ТЗ для продакшна",
-        "en": "Concepts, scripts, references and production briefs"
-      },
-      "f4": {
-        "ru": "Монтаж и упаковка до 8–10 Reels",
-        "en": "Editing and packaging of up to 8–10 Reels"
-      },
       "for": {
-        "ru": "Контент-стратегия и креативная система бренда: от позиционирования до готового контента.",
-        "en": "A complete content system: from concept and production planning to 8–10 ready-to-publish Reels."
+        "ru": "Контент-система и готовые ролики, когда снимать некогда и непонятно что.",
+        "en": "A content system and finished videos, for when there’s no time and no idea what to film."
+      },
+      "f5": {
+        "ru": "Площадки: Instagram / TikTok / LinkedIn",
+        "en": "Platforms: Instagram / TikTok / LinkedIn"
       }
     },
     "p2": {
+      "pain": {
+        "ru": "«У меня нет времени на соцсети»",
+        "en": "“I have no time for social media.”"
+      },
       "f0": {
-        "ru": "Ведение Instagram / TikTok / LinkedIn",
-        "en": "Instagram / TikTok / LinkedIn management"
+        "ru": "25 отредактированных видеороликов в месяц",
+        "en": "25 edited videos a month"
       },
       "f1": {
-        "ru": "Аналитика, оптимизация и AI-автоматизация",
-        "en": "Analytics, optimization and AI automation"
+        "ru": "Контент-план на месяц вперёд",
+        "en": "A content plan a month ahead"
       },
       "f2": {
-        "ru": "Стратегия соцсетей под цели бизнеса и рост бренда",
-        "en": "Social media strategy aligned with business goals and brand growth"
+        "ru": "Ежедневные Stories и стратегический сторителлинг",
+        "en": "Daily Stories and strategic storytelling"
       },
       "f3": {
-        "ru": "Контент-система: рубрики, форматы, виральность и механики продаж",
-        "en": "Content system: pillars, recurring formats, virality and sales mechanics"
+        "ru": "Стратегия соцсетей под цели бизнеса и рост бренда",
+        "en": "Social media strategy aligned with business goals and brand growth"
       },
       "f4": {
         "ru": "Креативное руководство и управление контент-процессом",
         "en": "Creative direction and content process management"
       },
       "f5": {
-        "ru": "Ежедневные Stories + стратегический сторителлинг",
-        "en": "Daily Stories + strategic storytelling"
+        "ru": "Аналитика, оптимизация и AI-автоматизация",
+        "en": "Analytics, optimization and AI automation"
       },
       "f6": {
-        "ru": "12–15 единиц контента + монтаж и финальная упаковка",
-        "en": "12–15 content pieces + editing and final packaging"
+        "ru": "Ведение Instagram / TikTok / LinkedIn",
+        "en": "Instagram / TikTok / LinkedIn management"
       },
       "for": {
-        "ru": "Полная система social media: стратегия, контент, дистрибуция и постоянная оптимизация.",
-        "en": "A complete growth system: from strategy and content funnels to 12–15 Reels, Stories and performance optimization."
+        "ru": "Полное ведение: вы не заходите в процесс, аккаунт работает без вас.",
+        "en": "Full management: you stay out of the process and the account runs without you."
       }
     },
     "p3": {
+      "pain": {
+        "ru": "«Мне нужны не лайки, а клиенты»",
+        "en": "“I need clients, not likes.”"
+      },
       "f0": {
         "ru": "Ведение Instagram / TikTok / LinkedIn",
         "en": "Instagram / TikTok / LinkedIn management"
@@ -264,8 +280,8 @@
         "en": "Pricing"
       },
       "h2": {
-        "ru": "Три формата работы.",
-        "en": "Three ways to work together."
+        "ru": "Три формата работы. С понятным объёмом.",
+        "en": "Three ways to work. With a clear volume."
       },
       "lede": {
         "ru": "Помесячно, без долгих обязательств. Рекламный бюджет оплачивается отдельно, напрямую площадке.",
@@ -418,19 +434,23 @@
     },
     "tick": {
       "t1": {
-        "ru": "Недвижимость · красота, велнес, медицина",
-        "en": "Real estate · beauty, wellness, medicine"
+        "ru": "Шоурумы, бьюти и клиники",
+        "en": "Showrooms, beauty and clinics"
       },
       "t2": {
-        "ru": "Блогинг, подкасты, онлайн-бизнес",
-        "en": "Blogging, podcasts, online business"
+        "ru": "Ритейл, фэшн, гостеприимство",
+        "en": "Retail, fashion, hospitality"
       },
       "t3": {
-        "ru": "Еда, ритейл, офлайн-бизнес",
-        "en": "Food, retail, offline businesses"
+        "ru": "Личные бренды, блогинг, онлайн-бизнес",
+        "en": "Personal brands, blogging, online business"
       }
     },
     "w1": {
+      "pain": {
+        "ru": "«Мой контент не выглядит на уровне моего бизнеса»",
+        "en": "“My content doesn’t look like my business.”"
+      },
       "tag": {
         "ru": "Цветочный бутик · премиум-сегмент",
         "en": "Flower boutique · premium segment"
@@ -465,27 +485,31 @@
       }
     },
     "w2": {
+      "pain": {
+        "ru": "«У меня нет времени на соцсети»",
+        "en": "“I have no time for social media.”"
+      },
       "tag": {
         "ru": "Бексултан Пернеш · юрист по визам в Дубае",
         "en": "Beksultan Pernesh · Dubai visa lawyer"
       },
       "h": {
-        "ru": "AI-first система контента",
-        "en": "AI-First Content System"
+        "ru": "Ни одного дня в кадре.",
+        "en": "Not One Day on Camera."
       },
       "l1": {
-        "ru": "Создала AI-аватар: клиент не хотел сниматься",
-        "en": "Created an AI avatar because the client didn't want to film"
+        "ru": "Клиент не хотел сниматься: лицом аккаунта стал его AI-аватар",
+        "en": "The client didn't want to film, so his AI avatar became the face of the account"
       },
       "l2": {
-        "ru": "Сценарии и монтаж Reels с сильными хуками в первые три секунды",
-        "en": "Reels scripts and edits with strong first-three-second hooks"
+        "ru": "Весь цикл на мне: стратегия, контент-план на месяц, сценарии, монтаж, публикация",
+        "en": "The full cycle sits with me: strategy, a monthly content plan, scripts, edit, publishing"
       },
       "l3": {
-        "ru": "Выстроила систему регулярных публикаций",
-        "en": "Built a system for regular content publishing"
+        "ru": "Регулярные выходы по графику: аккаунт не ждёт его расписания",
+        "en": "A standing publishing rhythm, so the account never waits on his calendar"
       },
-      "r1c": {
+      "f1": {
         "ru": "просмотров в месяц",
         "en": "monthly views"
       },
@@ -495,6 +519,10 @@
       }
     },
     "w3": {
+      "pain": {
+        "ru": "«Мне нужны не лайки, а клиенты»",
+        "en": "“I need clients, not likes.”"
+      },
       "tag": {
         "ru": "Proffer.ae · онлайн-платформа недвижимости",
         "en": "Proffer.ae · online real estate platform"
@@ -537,6 +565,10 @@
       }
     },
     "w4": {
+      "pain": {
+        "ru": "«Реклама идёт, а заявки дорогие»",
+        "en": "“Ads are running and leads cost too much.”"
+      },
       "tag": {
         "ru": "Etagi Dubai · агентство недвижимости",
         "en": "Etagi Dubai · real estate agency"
@@ -567,6 +599,10 @@
       }
     },
     "w5": {
+      "pain": {
+        "ru": "«Я не знаю, что снимать»",
+        "en": "“I don’t know what to post.”"
+      },
       "tag": {
         "ru": "Бренд доставки еды · Дубай",
         "en": "Food delivery brand · Dubai"
@@ -576,26 +612,26 @@
         "en": "Launched from Scratch"
       },
       "l1": {
-        "ru": "Полная визуальная концепция и мудборд: цвета и типографика бренда",
-        "en": "Full visual concept and moodboard, brand colours and typography"
+        "ru": "Бренд пришёл с нулём: ни концепции, ни кадров, ни понимания что снимать",
+        "en": "The brand arrived with nothing: no concept, no frames, no idea what to film"
       },
       "l2": {
-        "ru": "Шаблоны постов, сторис и обложки хайлайтов",
-        "en": "Post templates, story visuals and highlight covers"
+        "ru": "Собрала визуальную концепцию и мудборд: цвета, типографика, тон",
+        "en": "Built the visual concept and moodboard: colours, typography, tone of voice"
       },
       "l3": {
-        "ru": "Единый узнаваемый стиль и Reels с нуля",
-        "en": "A cohesive, recognizable style and Reels from zero"
+        "ru": "Шаблоны постов, сторис, обложки хайлайтов и Reels: система, а не разовые посты",
+        "en": "Post templates, story visuals, highlight covers and Reels: a system, not one-off posts"
       }
     },
     "work": {
       "eyebrow": {
-        "ru": "Избранные работы",
-        "en": "Selected work"
+        "ru": "Кейсы",
+        "en": "Case studies"
       },
       "h2": {
-        "ru": "Избранные работы. С цифрами.",
-        "en": "Selected work. Numbers included."
+        "ru": "С чем приходят. И что получают.",
+        "en": "What they come with. What they leave with."
       },
       "pdf": {
         "ru": "Смотреть полное портфолио (PDF)",
@@ -612,44 +648,32 @@
   "prices": {
     "reels": {
       "AED": {
-        "old": 4500,
-        "new": 3500
+        "old": 3999,
+        "new": 3999
       },
       "USD": {
-        "old": 1225,
-        "new": 950
-      },
-      "RUB": {
-        "old": 99000,
-        "new": 77000
+        "old": 1089,
+        "new": 1089
       }
     },
     "growth": {
       "AED": {
-        "old": 6900,
-        "new": 5900
+        "old": 5999,
+        "new": 5999
       },
       "USD": {
-        "old": 1880,
-        "new": 1600
-      },
-      "RUB": {
-        "old": 152000,
-        "new": 130000
+        "old": 1639,
+        "new": 1639
       }
     },
     "funnel": {
       "AED": {
-        "old": 12500,
-        "new": 9900
+        "old": 9990,
+        "new": 9990
       },
       "USD": {
-        "old": 3400,
-        "new": 2700
-      },
-      "RUB": {
-        "old": 275000,
-        "new": 218000
+        "old": 2719,
+        "new": 2719
       }
     }
   },
@@ -659,7 +683,7 @@
     "flo1": "img/floberry-1.jpg",
     "flo2": "img/floberry-2.jpg",
     "flo3": "img/floberry-3.jpg",
-    "shef": "img/shef.jpg",
+    "lawyer": "img/lawyer-studio.jpg",
     "proffer": "img/proffer.jpg",
     "etagi": "img/etagi.jpg",
     "food": "img/food.jpg"
