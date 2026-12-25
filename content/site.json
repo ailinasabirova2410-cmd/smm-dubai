@@ -170,8 +170,8 @@
         "en": "“I don’t know what to post.”"
       },
       "f0": {
-        "ru": "15 отредактированных видеороликов в месяц",
-        "en": "15 edited videos a month"
+        "ru": "8 отредактированных видеороликов в месяц",
+        "en": "8 edited videos a month"
       },
       "f1": {
         "ru": "Контент-план на месяц: рубрики, темы, форматы",
@@ -204,8 +204,8 @@
         "en": "“I have no time for social media.”"
       },
       "f0": {
-        "ru": "25 отредактированных видеороликов в месяц",
-        "en": "25 edited videos a month"
+        "ru": "15 отредактированных видеороликов в месяц",
+        "en": "15 edited videos a month"
       },
       "f1": {
         "ru": "Контент-план на месяц вперёд",
@@ -648,22 +648,22 @@
   "prices": {
     "reels": {
       "AED": {
-        "old": 3999,
-        "new": 3999
+        "old": 3500,
+        "new": 3500
       },
       "USD": {
-        "old": 1089,
-        "new": 1089
+        "old": 949,
+        "new": 949
       }
     },
     "growth": {
       "AED": {
-        "old": 5999,
-        "new": 5999
+        "old": 5000,
+        "new": 5000
       },
       "USD": {
-        "old": 1639,
-        "new": 1639
+        "old": 1359,
+        "new": 1359
       }
     },
     "funnel": {
@@ -678,8 +678,8 @@
     }
   },
   "images": {
-    "hero": "img/hero-v2.jpg",
-    "photo": "img/photo-v2.jpg",
+    "hero": "img/hero-v3.jpg",
+    "photo": "img/photo-v3.jpg",
     "flo1": "img/floberry-1.jpg",
     "flo2": "img/floberry-2.jpg",
     "flo3": "img/floberry-3.jpg",
