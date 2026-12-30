@@ -274,14 +274,44 @@
         "en": "A complete marketing system built to generate demand, leads and measurable business growth."
       }
     },
+    "p4": {
+      "pain": {
+        "ru": "«Контент нужен, а снимать некому»",
+        "en": "“We need content and nobody to shoot it.”"
+      },
+      "for": {
+        "ru": "Ведение плюс регулярный продакшн: съёмку организую и веду я, с командой.",
+        "en": "Management plus regular production: I set up and run the shoot, with a crew."
+      },
+      "f0": {
+        "ru": "20 отредактированных видеороликов в месяц",
+        "en": "20 edited videos a month"
+      },
+      "f1": {
+        "ru": "Продакшн-день раз в месяц: локация, свет, команда на мне",
+        "en": "One production day a month: location, light and crew are on me"
+      },
+      "f2": {
+        "ru": "Всё из Growth: контент-план, Stories, стратегия, аналитика",
+        "en": "Everything in Growth: content plan, Stories, strategy, analytics"
+      },
+      "f3": {
+        "ru": "Креативное руководство и управление контент-процессом",
+        "en": "Creative direction and content process management"
+      },
+      "f4": {
+        "ru": "Ведение Instagram / TikTok / LinkedIn",
+        "en": "Instagram / TikTok / LinkedIn management"
+      }
+    },
     "pr": {
       "eyebrow": {
         "ru": "Тарифы",
         "en": "Pricing"
       },
       "h2": {
-        "ru": "Три формата работы. С понятным объёмом.",
-        "en": "Three ways to work. With a clear volume."
+        "ru": "Четыре формата работы. С понятным объёмом.",
+        "en": "Four ways to work. With a clear volume."
       },
       "lede": {
         "ru": "Помесячно, без долгих обязательств. Рекламный бюджет оплачивается отдельно, напрямую площадке.",
@@ -656,6 +686,16 @@
       "USD": {
         "old": 1359,
         "new": 1359
+      }
+    },
+    "studio": {
+      "AED": {
+        "old": 7000,
+        "new": 7000
+      },
+      "USD": {
+        "old": 1899,
+        "new": 1899
       }
     },
     "funnel": {
