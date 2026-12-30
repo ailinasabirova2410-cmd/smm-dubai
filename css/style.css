@@ -295,3 +295,31 @@ h1 .on,h2 .on{font-style:italic;color:var(--rose);font-weight:400}
   .hero-txt > *,.hero-photo,.stats .stat{animation:none}
   .rise,.rise.pre{transition:none;opacity:1;transform:none}
 }
+
+/* ---- Arabic, right to left ---- */
+[dir="rtl"]{
+  --display:"Amiri",Georgia,serif;
+  --body:"IBM Plex Sans Arabic",system-ui,sans-serif;
+  --mono:"IBM Plex Sans Arabic",ui-monospace,monospace;
+}
+/* Arabic has no capitals, and letter-spacing breaks the joins */
+[dir="rtl"] .eyebrow,[dir="rtl"] .tag,[dir="rtl"] .role,[dir="rtl"] .figures,
+[dir="rtl"] .ticker span,[dir="rtl"] .stat small,[dir="rtl"] .cmetrics small,
+[dir="rtl"] .ba small,[dir="rtl"] .price-per,[dir="rtl"] .pill,[dir="rtl"] .seg button{
+  letter-spacing:0;text-transform:none}
+[dir="rtl"] h1,[dir="rtl"] h2{letter-spacing:0;line-height:1.25}
+[dir="rtl"] h3{line-height:1.35}
+[dir="rtl"] .case li{padding-left:0;padding-right:22px}
+[dir="rtl"] .case li::before{left:auto;right:0}
+[dir="rtl"] .pain{padding-left:0;padding-right:16px;border-left:0;border-right:2px solid rgba(192,132,87,.5)}
+[dir="rtl"] .plan.hot .pain{border-right-color:rgba(142,75,51,.55)}
+[dir="rtl"] .quote{padding-left:0;padding-right:20px;border-left:0;border-right:2px solid var(--rose)}
+[dir="rtl"] .brand{margin-right:0;margin-left:auto}
+[dir="rtl"] .plan .pill{left:auto;right:28px}
+[dir="rtl"] .wm{left:auto;right:-56%;transform:scaleX(-1)}
+[dir="rtl"] .ticker-track{animation-name:tickRtl}
+@keyframes tickRtl{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+[dir="rtl"] .lead-form input,[dir="rtl"] .lead-form select,[dir="rtl"] .lead-form textarea{text-align:right}
+/* digits and latin brand names stay left to right inside Arabic text */
+[dir="rtl"] .ba,[dir="rtl"] .figures,[dir="rtl"] .cmetrics b,[dir="rtl"] .stat b,
+[dir="rtl"] .price-new,[dir="rtl"] .strip b{direction:ltr;unicode-bidi:isolate}

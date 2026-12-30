@@ -3,627 +3,772 @@
     "about": {
       "eyebrow": {
         "ru": "Обо мне",
-        "en": "About"
+        "en": "About",
+        "ar": "نبذة عني"
       },
       "h2": {
         "ru": "Сначала стратегия. Потом контент, который решает задачи бизнеса.",
-        "en": "Strategy first. Content with a business purpose."
+        "en": "Strategy first. Content with a business purpose.",
+        "ar": "الاستراتيجية أولاً. ثم محتوى يخدم هدفاً تجارياً."
       },
       "lede": {
         "ru": "Я работаю на стыке стратегии соцсетей, creative direction и digital-маркетинга. Выстраиваю контент-системы, которые усиливают позиционирование, растят охваты и превращают внимание в бизнес-результат - с AI и автоматизацией внутри процессов.",
-        "en": "I work at the intersection of social media strategy, creative direction and digital marketing. I build content systems that strengthen positioning, grow reach and turn attention into business results - with AI and automation built into the process."
+        "en": "I work at the intersection of social media strategy, creative direction and digital marketing. I build content systems that strengthen positioning, grow reach and turn attention into business results - with AI and automation built into the process.",
+        "ar": "أعمل عند تقاطع استراتيجية السوشال ميديا والإدارة الإبداعية والتسويق الرقمي. أبني أنظمة محتوى تقوّي حضور العلامة وتزيد الوصول وتحوّل الانتباه إلى نتائج تجارية، مع الذكاء الاصطناعي والأتمتة داخل العملية."
       },
       "quote": {
         "ru": "Я не просто выполняю бриф - я нахожу точку роста, выстраиваю систему и веду процесс.",
-        "en": "I don’t just execute briefs - I find the opportunity, build the system and lead the process."
+        "en": "I don’t just execute briefs - I find the opportunity, build the system and lead the process.",
+        "ar": "أنا لا أنفّذ البريف فقط. أجد نقطة النمو، وأبني النظام، وأقود العملية."
       }
     },
     "brand": {
       "name": {
         "ru": "Айлина Сабирова",
-        "en": "Ailina Sabirova"
+        "en": "Ailina Sabirova",
+        "ar": "أيلينا صابيروفا"
       },
       "role": {
         "ru": "AI & SOCIAL MEDIA MANAGER",
-        "en": "AI & SOCIAL MEDIA MANAGER"
+        "en": "AI & SOCIAL MEDIA MANAGER",
+        "ar": "مديرة سوشال ميديا وذكاء اصطناعي"
       }
     },
     "ct": {
       "eyebrow": {
         "ru": "Связаться",
-        "en": "Get in touch"
+        "en": "Get in touch",
+        "ar": "تواصلي معي"
       },
       "h2": {
         "ru": "Пришлите аккаунт - получите честный ответ.",
-        "en": "Send your account - get an honest answer."
+        "en": "Send your account - get an honest answer.",
+        "ar": "أرسل حسابك وستحصل على رأي صريح."
       },
       "ig": {
         "ru": "Instagram",
-        "en": "Instagram"
+        "en": "Instagram",
+        "ar": "إنستغرام"
       },
       "lede": {
         "ru": "Расскажите, что продаёте и где застряли. Скажу, с чего бы начала и стоит ли вообще за это платить.",
-        "en": "Tell me what you sell and where you're stuck. I'll say what I'd do first, and whether it's worth paying me for it at all."
+        "en": "Tell me what you sell and where you're stuck. I'll say what I'd do first, and whether it's worth paying me for it at all.",
+        "ar": "أخبرني ماذا تبيع وأين تعثّرت. سأقول لك من أين كنت سأبدأ، وهل يستحق الأمر أن تدفع مقابله أصلاً."
       },
       "mail": {
         "ru": "Почта",
-        "en": "Email"
+        "en": "Email",
+        "ar": "البريد الإلكتروني"
       },
       "tg": {
         "ru": "@ailnsabr - отвечаю быстрее всего",
-        "en": "@ailnsabr - fastest reply"
+        "en": "@ailnsabr - fastest reply",
+        "ar": "‎@ailnsabr · الرد الأسرع"
       }
     },
     "cta": {
       "results": {
         "ru": "Смотреть результаты",
-        "en": "See the results"
+        "en": "See the results",
+        "ar": "شاهد النتائج"
       },
       "tg": {
         "ru": "Написать в Telegram",
-        "en": "Message on Telegram"
+        "en": "Message on Telegram",
+        "ar": "راسلني على تيليغرام"
       },
       "wa": {
         "ru": "Написать в WhatsApp",
-        "en": "Message on WhatsApp"
+        "en": "Message on WhatsApp",
+        "ar": "راسلني على واتساب"
       }
     },
     "f": {
       "contact": {
         "ru": "Telegram или WhatsApp",
-        "en": "Telegram or WhatsApp"
+        "en": "Telegram or WhatsApp",
+        "ar": "تيليغرام أو واتساب"
       },
       "msg": {
         "ru": "Что нужно?",
-        "en": "What do you need?"
+        "en": "What do you need?",
+        "ar": "ما الذي تحتاجه؟"
       },
       "n1": {
         "ru": "Luxury, fashion и lifestyle-бренды",
-        "en": "Luxury, Fashion & Lifestyle"
+        "en": "Luxury, Fashion & Lifestyle",
+        "ar": "الفخامة والأزياء وأسلوب الحياة"
       },
       "n2": {
         "ru": "Beauty, wellness и эстетика",
-        "en": "Beauty, Wellness & Aesthetics"
+        "en": "Beauty, Wellness & Aesthetics",
+        "ar": "الجمال والعافية والجماليات"
       },
       "n3": {
         "ru": "Hospitality, мероприятия и experience-проекты",
-        "en": "Hospitality, Events & Experiences"
+        "en": "Hospitality, Events & Experiences",
+        "ar": "الضيافة والفعاليات والتجارب"
       },
       "n4": {
         "ru": "Ритейл, e-commerce и потребительские бренды",
-        "en": "Retail, E-commerce & Consumer Brands"
+        "en": "Retail, E-commerce & Consumer Brands",
+        "ar": "التجزئة والتجارة الإلكترونية والعلامات الاستهلاكية"
       },
       "n5": {
         "ru": "Личные бренды и эксперты",
-        "en": "Personal Brands & Experts"
+        "en": "Personal Brands & Experts",
+        "ar": "العلامات الشخصية والخبراء"
       },
       "n6": {
         "ru": "Другое",
-        "en": "Other"
+        "en": "Other",
+        "ar": "أخرى"
       },
       "name": {
         "ru": "Ваше имя",
-        "en": "Your name"
+        "en": "Your name",
+        "ar": "اسمك"
       },
       "niche": {
         "ru": "Ваша ниша",
-        "en": "Your niche"
+        "en": "Your niche",
+        "ar": "مجال عملك"
       },
       "note": {
         "ru": "Приходит сразу мне лично. Никаких рассылок и спама.",
-        "en": "Comes straight to me. No newsletters, no spam."
+        "en": "Comes straight to me. No newsletters, no spam.",
+        "ar": "تصلني مباشرة. بلا نشرات بريدية وبلا إزعاج."
       },
       "send": {
         "ru": "Отправить заявку",
-        "en": "Send request"
+        "en": "Send request",
+        "ar": "إرسال الطلب"
       },
       "sent": {
         "ru": "<b>Спасибо - заявка отправлена.</b><br>Отвечу в Telegram в течение нескольких часов.",
-        "en": "<b>Thanks - request sent.</b><br>\r\n          I'll reply in Telegram within a few hours."
+        "en": "<b>Thanks - request sent.</b><br>\r\n          I'll reply in Telegram within a few hours.",
+        "ar": "<b>شكراً، تم إرسال الطلب.</b><br>سأرد على تيليغرام خلال ساعات."
       }
     },
     "foot": {
       "copy": {
         "ru": "© 2026 Айлина Сабирова · Стратегия соцсетей и Digital-маркетинг · Дубай, ОАЭ",
-        "en": "© 2026 Ailina Sabirova · Social Media Strategy & Digital Marketing · Dubai, UAE"
+        "en": "© 2026 Ailina Sabirova · Social Media Strategy & Digital Marketing · Dubai, UAE",
+        "ar": "© 2026 أيلينا صابيروفا · استراتيجية سوشال ميديا وتسويق رقمي · دبي، الإمارات"
       }
     },
     "hero": {
       "eyebrow": {
         "ru": "SMM · DIGITAL-СТРАТЕГИЯ · AI · ДУБАЙ",
-        "en": "SMM · DIGITAL STRATEGY · AI · DUBAI"
+        "en": "SMM · DIGITAL STRATEGY · AI · DUBAI",
+        "ar": "سوشال ميديا · استراتيجية رقمية · ذكاء اصطناعي · دبي"
       },
       "h1": {
         "ru": "Соцсети, которые приводят клиентов.<br><span class=\"on\">Стратегия, контент и AI-система - под ключ.</span>",
-        "en": "Social media that brings clients.<br><span class=\"on\">Strategy, content and an AI system - end to end.</span>"
+        "en": "Social media that brings clients.<br><span class=\"on\">Strategy, content and an AI system - end to end.</span>",
+        "ar": "سوشال ميديا تجلب لك العملاء.<br><span class=\"on\">استراتيجية ومحتوى ونظام ذكاء اصطناعي، متكاملاً.</span>"
       },
       "lede": {
         "ru": "SMM, контент-стратегия, creative direction и AI-автоматизация для брендов, которым нужны охваты, сильное позиционирование и продажи.",
-        "en": "SMM, content strategy, creative direction and AI automation for brands that want stronger reach, positioning and sales."
+        "en": "SMM, content strategy, creative direction and AI automation for brands that want stronger reach, positioning and sales.",
+        "ar": "إدارة سوشال ميديا واستراتيجية محتوى وإدارة إبداعية وأتمتة بالذكاء الاصطناعي، لعلامات تريد وصولاً أوسع وحضوراً أقوى ومبيعات."
       }
     },
     "nav": {
       "about": {
         "ru": "Обо мне",
-        "en": "About"
+        "en": "About",
+        "ar": "نبذة عني"
       },
       "contact": {
         "ru": "Контакты",
-        "en": "Contact"
+        "en": "Contact",
+        "ar": "تواصل"
       },
       "pricing": {
         "ru": "Тарифы",
-        "en": "Pricing"
+        "en": "Pricing",
+        "ar": "الباقات"
       },
       "services": {
         "ru": "Услуги",
-        "en": "Services"
+        "en": "Services",
+        "ar": "الخدمات"
       },
       "work": {
         "ru": "Работы",
-        "en": "Work"
+        "en": "Work",
+        "ar": "الأعمال"
       }
     },
     "p1": {
       "pain": {
         "ru": "«У меня нет времени на соцсети»",
-        "en": "“I have no time for social media.”"
+        "en": "“I have no time for social media.”",
+        "ar": "«ليس لدي وقت للسوشال ميديا»"
       },
       "for": {
         "ru": "Полная ответственность за Instagram: контент, график, публикация. Вы не заходите в процесс.",
-        "en": "Full ownership of Instagram: content, schedule, publishing. You stay out of the process."
+        "en": "Full ownership of Instagram: content, schedule, publishing. You stay out of the process.",
+        "ar": "مسؤولية كاملة عن إنستغرام: المحتوى والجدول والنشر. أنت خارج العملية تماماً."
       },
       "f0": {
         "ru": "15 единиц контента в месяц",
-        "en": "15 content pieces a month"
+        "en": "15 content pieces a month",
+        "ar": "15 وحدة محتوى شهرياً"
       },
       "f1": {
         "ru": "Только Instagram",
-        "en": "Instagram only"
+        "en": "Instagram only",
+        "ar": "إنستغرام فقط"
       },
       "f2": {
         "ru": "Ежедневные Stories",
-        "en": "Daily Stories"
+        "en": "Daily Stories",
+        "ar": "ستوريز يومية"
       },
       "f3": {
         "ru": "Съёмка на телефон и монтаж видео",
-        "en": "Phone shooting and video editing"
+        "en": "Phone shooting and video editing",
+        "ar": "تصوير بالهاتف ومونتاج الفيديو"
       },
       "f4": {
         "ru": "Понятная метрика: отчёт каждый месяц",
-        "en": "Clear metrics: a report every month"
+        "en": "Clear metrics: a report every month",
+        "ar": "مؤشرات واضحة: تقرير كل شهر"
       },
       "f5": {
         "ru": "Полная ответственность за аккаунт и выход контента",
-        "en": "Full ownership of the account and of what goes out"
+        "en": "Full ownership of the account and of what goes out",
+        "ar": "مسؤولية كاملة عن الحساب وعن كل ما يُنشر"
       }
     },
     "p2": {
       "pain": {
         "ru": "«Одного Instagram нам уже мало»",
-        "en": "“Instagram alone is no longer enough.”"
+        "en": "“Instagram alone is no longer enough.”",
+        "ar": "«إنستغرام وحده لم يعد كافياً»"
       },
       "for": {
         "ru": "Все площадки и вся система: стратегия, контент, дистрибуция и оптимизация.",
-        "en": "Every platform and the whole system: strategy, content, distribution and optimization."
+        "en": "Every platform and the whole system: strategy, content, distribution and optimization.",
+        "ar": "كل المنصات والنظام كاملاً: استراتيجية ومحتوى وتوزيع وتحسين مستمر."
       },
       "f0": {
         "ru": "25 единиц контента в месяц",
-        "en": "25 content pieces a month"
+        "en": "25 content pieces a month",
+        "ar": "25 وحدة محتوى شهرياً"
       },
       "f1": {
         "ru": "Instagram, TikTok и LinkedIn",
-        "en": "Instagram, TikTok and LinkedIn"
+        "en": "Instagram, TikTok and LinkedIn",
+        "ar": "إنستغرام وتيك توك ولينكد إن"
       },
       "f2": {
         "ru": "Всё из Essential, включая ежедневные Stories и отчёт",
-        "en": "Everything in Essential, daily Stories and the monthly report included"
+        "en": "Everything in Essential, daily Stories and the monthly report included",
+        "ar": "كل ما في باقة Essential، مع الستوريز اليومية والتقرير الشهري"
       },
       "f3": {
         "ru": "Стратегия соцсетей под цели бизнеса и рост бренда",
-        "en": "Social media strategy aligned with business goals and brand growth"
+        "en": "Social media strategy aligned with business goals and brand growth",
+        "ar": "استراتيجية سوشال ميديا مبنية على أهداف العمل ونمو العلامة"
       },
       "f4": {
         "ru": "Креативное руководство и управление контент-процессом",
-        "en": "Creative direction and content process management"
+        "en": "Creative direction and content process management",
+        "ar": "إدارة إبداعية وإدارة كاملة لعملية المحتوى"
       },
       "f5": {
         "ru": "Аналитика, оптимизация и AI-автоматизация",
-        "en": "Analytics, optimization and AI automation"
+        "en": "Analytics, optimization and AI automation",
+        "ar": "تحليلات وتحسين وأتمتة بالذكاء الاصطناعي"
       }
     },
     "p3": {
       "pain": {
         "ru": "«Мне нужны не лайки, а клиенты»",
-        "en": "“I need clients, not likes.”"
+        "en": "“I need clients, not likes.”",
+        "ar": "«أريد عملاء، لا إعجابات»"
       },
       "f0": {
         "ru": "Ведение Instagram / TikTok / LinkedIn",
-        "en": "Instagram / TikTok / LinkedIn management"
+        "en": "Instagram / TikTok / LinkedIn management",
+        "ar": "إدارة إنستغرام وتيك توك ولينكد إن"
       },
       "f1": {
         "ru": "Исследование рынка, конкурентов и целевой аудитории",
-        "en": "Market, competitor & target audience research"
+        "en": "Market, competitor & target audience research",
+        "ar": "دراسة السوق والمنافسين والجمهور المستهدف"
       },
       "f2": {
         "ru": "B2B и B2C стратегия привлечения клиентов и лид-воронки",
-        "en": "B2B & B2C acquisition strategy and lead funnels"
+        "en": "B2B & B2C acquisition strategy and lead funnels",
+        "ar": "استراتيجية استقطاب B2B وB2C ومسارات العملاء المحتملين"
       },
       "f3": {
         "ru": "Офферы, путь клиента и стратегия конверсии в продажи",
-        "en": "Offers, customer journey & sales conversion strategy"
+        "en": "Offers, customer journey & sales conversion strategy",
+        "ar": "العروض ورحلة العميل واستراتيجية التحويل إلى مبيعات"
       },
       "f4": {
         "ru": "Платное продвижение, партнёрства и аналитика эффективности",
-        "en": "Paid media, partnerships & performance analytics"
+        "en": "Paid media, partnerships & performance analytics",
+        "ar": "إعلانات مدفوعة وشراكات وتحليل الأداء"
       },
       "f5": {
         "ru": "Стратегия выхода на рынок и маркетинговые кампании",
-        "en": "Go-to-market & campaign strategy"
+        "en": "Go-to-market & campaign strategy",
+        "ar": "استراتيجية دخول السوق والحملات التسويقية"
       },
       "f6": {
         "ru": "Распределение маркетингового бюджета и контроль ROI",
-        "en": "Marketing budget allocation & ROI tracking"
+        "en": "Marketing budget allocation & ROI tracking",
+        "ar": "توزيع ميزانية التسويق ومتابعة العائد على الاستثمار"
       },
       "for": {
         "ru": "Полная маркетинговая система для создания спроса, привлечения лидов и роста бизнеса.",
-        "en": "A complete marketing system built to generate demand, leads and measurable business growth."
+        "en": "A complete marketing system built to generate demand, leads and measurable business growth.",
+        "ar": "نظام تسويقي متكامل لصناعة الطلب وجلب العملاء المحتملين ونمو قابل للقياس."
       }
     },
     "pr": {
       "eyebrow": {
         "ru": "Тарифы",
-        "en": "Pricing"
+        "en": "Pricing",
+        "ar": "الباقات"
       },
       "h2": {
         "ru": "Три формата работы. С понятным объёмом.",
-        "en": "Three ways to work. With a clear volume."
+        "en": "Three ways to work. With a clear volume.",
+        "ar": "ثلاث صيغ للعمل. بحجم واضح."
       },
       "lede": {
         "ru": "Помесячно, без долгих обязательств. Рекламный бюджет оплачивается отдельно, напрямую площадке.",
-        "en": "Monthly, no long lock-in. Ad budget is paid separately, directly to the platform."
+        "en": "Monthly, no long lock-in. Ad budget is paid separately, directly to the platform.",
+        "ar": "شهرياً وبلا التزام طويل. ميزانية الإعلانات تُدفع منفصلة ومباشرة للمنصة."
       },
       "note": {
         "ru": "Цены за месяц, без рекламного бюджета. Не знаете, что выбрать? Пришлите аккаунт - скажу честно, что нужно именно вам.",
-        "en": "Prices are per month and exclude ad spend. Not sure which fits? Send your account - I'll tell you honestly which one you need."
+        "en": "Prices are per month and exclude ad spend. Not sure which fits? Send your account - I'll tell you honestly which one you need.",
+        "ar": "الأسعار شهرية ولا تشمل ميزانية الإعلانات. لا تعرف أيها يناسبك؟ أرسل حسابك وسأقول لك بصراحة ما الذي تحتاجه."
       },
       "per": {
         "ru": "в месяц",
-        "en": "per month"
+        "en": "per month",
+        "ar": "شهرياً"
       },
       "pop": {
         "ru": "Чаще выбирают",
-        "en": "Most chosen"
+        "en": "Most chosen",
+        "ar": "الأكثر اختياراً"
       }
     },
     "proc": {
       "1d": {
         "ru": "Тренды, конкуренты и то, на чём ваша аудитория реально останавливается.",
-        "en": "Trends, competitors, and what your audience actually stops for."
+        "en": "Trends, competitors, and what your audience actually stops for.",
+        "ar": "الترندات والمنافسون وما يتوقف عنده جمهورك فعلاً."
       },
       "1t": {
         "ru": "Исследование и стратегия",
-        "en": "Research & Strategic Direction"
+        "en": "Research & Strategic Direction",
+        "ar": "البحث والتوجه الاستراتيجي"
       },
       "2d": {
         "ru": "Понятная система на месяц: темы, форматы, кампании и ритм публикаций.",
-        "en": "A clear monthly system: topics, formats, campaigns and publishing rhythm."
+        "en": "A clear monthly system: topics, formats, campaigns and publishing rhythm.",
+        "ar": "نظام واضح للشهر: المواضيع والصيغ والحملات وإيقاع النشر."
       },
       "2t": {
         "ru": "Планирование контента и кампаний",
-        "en": "Content & Campaign Planning"
+        "en": "Content & Campaign Planning",
+        "ar": "تخطيط المحتوى والحملات"
       },
       "3d": {
         "ru": "Концепции, сценарии, референсы, ТЗ и координация креативной команды.",
-        "en": "Concepts, scripts, references, production briefs and coordination of the creative team."
+        "en": "Concepts, scripts, references, production briefs and coordination of the creative team.",
+        "ar": "المفاهيم والسيناريوهات والمراجع وبريفات الإنتاج وتنسيق الفريق الإبداعي."
       },
       "3t": {
         "ru": "Управление креативным продакшном",
-        "en": "Creative Production Management"
+        "en": "Creative Production Management",
+        "ar": "إدارة الإنتاج الإبداعي"
       },
       "4d": {
         "ru": "Планирование публикаций, система дистрибуции и AI-автоматизация для стабильной работы контента.",
-        "en": "Content scheduling, publishing systems and AI automation for a consistent workflow."
+        "en": "Content scheduling, publishing systems and AI automation for a consistent workflow.",
+        "ar": "جدولة النشر وأنظمة التوزيع وأتمتة بالذكاء الاصطناعي لعمل ثابت ومستقر."
       },
       "4t": {
         "ru": "Дистрибуция и автоматизация",
-        "en": "Distribution & Automation"
+        "en": "Distribution & Automation",
+        "ar": "التوزيع والأتمتة"
       },
       "5d": {
         "ru": "Анализ результатов, поиск точек роста и оптимизация стратегии на основе данных.",
-        "en": "Tracking performance, identifying what drives growth and optimizing the strategy based on data."
+        "en": "Tracking performance, identifying what drives growth and optimizing the strategy based on data.",
+        "ar": "قياس النتائج وتحديد ما يصنع النمو وتحسين الاستراتيجية بناءً على البيانات."
       },
       "5t": {
         "ru": "Анализ эффективности",
-        "en": "Performance Analysis"
+        "en": "Performance Analysis",
+        "ar": "تحليل الأداء"
       },
       "eyebrow": {
         "ru": "Как идёт работа",
-        "en": "How the work runs"
+        "en": "How the work runs",
+        "ar": "كيف يسير العمل"
       },
       "h2": {
         "ru": "От стратегии до измеримого результата.",
-        "en": "From strategy to measurable results."
+        "en": "From strategy to measurable results.",
+        "ar": "من الاستراتيجية إلى نتيجة قابلة للقياس."
       }
     },
     "stat": {
       "leads": {
         "ru": "лидов приведено клиентам",
-        "en": "leads delivered to clients"
+        "en": "leads delivered to clients",
+        "ar": "عميل محتمل جلبتهم للعملاء"
       },
       "reach": {
         "ru": "охвата в месяц на пике",
-        "en": "monthly reach at peak"
+        "en": "monthly reach at peak",
+        "ar": "وصول شهري في الذروة"
       },
       "reels": {
         "ru": "Reels снято и упаковано",
-        "en": "Reels produced end to end"
+        "en": "Reels produced end to end",
+        "ar": "ريلز أُنتجت بالكامل"
       },
       "views": {
         "ru": "подписчиков выращено клиентам",
-        "en": "followers grown for clients"
+        "en": "followers grown for clients",
+        "ar": "متابع نمّيتهم للعملاء"
       }
     },
     "strip": {
       "s1": {
         "ru": "органических просмотров",
-        "en": "organic views"
+        "en": "organic views",
+        "ar": "مشاهدة عضوية"
       },
       "s2": {
         "ru": "лидов приведено клиентам",
-        "en": "leads delivered to clients"
+        "en": "leads delivered to clients",
+        "ar": "عميل محتمل جلبتهم للعملاء"
       },
       "s3": {
         "ru": "Reels снято и упаковано",
-        "en": "Reels produced"
+        "en": "Reels produced",
+        "ar": "ريلز أُنتجت"
       }
     },
     "svc": {
       "1d": {
         "ru": "Стратегия, позиционирование, контент-направления и точки роста под задачи бизнеса.",
-        "en": "Strategy, positioning, content pillars and growth direction built around your business goals."
+        "en": "Strategy, positioning, content pillars and growth direction built around your business goals.",
+        "ar": "استراتيجية وتموضع ومحاور محتوى واتجاه نمو مبني على أهداف عملك."
       },
       "1t": {
         "ru": "Стратегия соцсетей",
-        "en": "Social Media Strategy"
+        "en": "Social Media Strategy",
+        "ar": "استراتيجية السوشال ميديا"
       },
       "2d": {
         "ru": "Reels, сторителлинг, виральные механики и контент-системы для роста охватов и внимания.",
-        "en": "Reels, storytelling, viral mechanics and content systems designed to grow reach and attention."
+        "en": "Reels, storytelling, viral mechanics and content systems designed to grow reach and attention.",
+        "ar": "ريلز وسرد قصصي وآليات انتشار وأنظمة محتوى مصمّمة لزيادة الوصول والانتباه."
       },
       "2t": {
         "ru": "Контент-системы и виральность",
-        "en": "Content Systems & Virality"
+        "en": "Content Systems & Virality",
+        "ar": "أنظمة المحتوى والانتشار"
       },
       "3d": {
         "ru": "Концепции, референсы, сценарии, ТЗ и координация креативной команды.",
-        "en": "Concepts, references, scripts, production briefs and coordination of the creative team."
+        "en": "Concepts, references, scripts, production briefs and coordination of the creative team.",
+        "ar": "مفاهيم ومراجع وسيناريوهات وبريفات إنتاج وتنسيق الفريق الإبداعي."
       },
       "3t": {
         "ru": "Креативное руководство",
-        "en": "Creative Direction"
+        "en": "Creative Direction",
+        "ar": "الإدارة الإبداعية"
       },
       "4d": {
         "ru": "AI-процессы, которые сокращают ручную работу, ускоряют продакшн и автоматизируют публикации.",
-        "en": "AI-powered workflows that reduce manual work, speed up production and simplify publishing."
+        "en": "AI-powered workflows that reduce manual work, speed up production and simplify publishing.",
+        "ar": "عمليات مدعومة بالذكاء الاصطناعي تقلّل العمل اليدوي وتسرّع الإنتاج وتبسّط النشر."
       },
       "4t": {
         "ru": "AI-контент и автоматизация",
-        "en": "AI Content & Automation"
+        "en": "AI Content & Automation",
+        "ar": "محتوى الذكاء الاصطناعي والأتمتة"
       },
       "5d": {
         "ru": "Исследование аудитории, воронки, эффективность кампаний и оптимизация на основе бизнес-метрик.",
-        "en": "Audience research, funnels, campaign performance and optimization based on business metrics."
+        "en": "Audience research, funnels, campaign performance and optimization based on business metrics.",
+        "ar": "دراسة الجمهور والمسارات وأداء الحملات والتحسين بناءً على مؤشرات العمل."
       },
       "5t": {
         "ru": "Digital-маркетинг и аналитика",
-        "en": "Digital Marketing & Analytics"
+        "en": "Digital Marketing & Analytics",
+        "ar": "التسويق الرقمي والتحليلات"
       },
       "eyebrow": {
         "ru": "Что я делаю",
-        "en": "What I do"
+        "en": "What I do",
+        "ar": "ما الذي أقدمه"
       },
       "h2": {
         "ru": "Пять направлений - каждое до результата.",
-        "en": "Five things, done properly."
+        "en": "Five things, done properly.",
+        "ar": "خمسة اتجاهات، كلٌّ منها حتى النتيجة."
       }
     },
     "tick": {
       "t1": {
         "ru": "Шоурумы, бьюти и клиники",
-        "en": "Showrooms, beauty and clinics"
+        "en": "Showrooms, beauty and clinics",
+        "ar": "صالات العرض والتجميل والعيادات"
       },
       "t2": {
         "ru": "Ритейл, фэшн, гостеприимство",
-        "en": "Retail, fashion, hospitality"
+        "en": "Retail, fashion, hospitality",
+        "ar": "التجزئة والأزياء والضيافة"
       },
       "t3": {
         "ru": "Личные бренды, блогинг, онлайн-бизнес",
-        "en": "Personal brands, blogging, online business"
+        "en": "Personal brands, blogging, online business",
+        "ar": "العلامات الشخصية والتدوين والأعمال الرقمية"
       }
     },
     "w1": {
       "pain": {
         "ru": "«Мой контент не выглядит на уровне моего бизнеса»",
-        "en": "“My content doesn’t look like my business.”"
+        "en": "“My content doesn’t look like my business.”",
+        "ar": "«محتواي لا يبدو بمستوى عملي»"
       },
       "tag": {
         "ru": "Цветочный бутик · премиум-сегмент",
-        "en": "Flower boutique · premium segment"
+        "en": "Flower boutique · premium segment",
+        "ar": "بوتيك زهور · القطاع الفاخر"
       },
       "h": {
         "ru": "Один Reel. Половина аккаунта.",
-        "en": "One Reel. Half the Account."
+        "en": "One Reel. Half the Account.",
+        "ar": "ريلز واحد. نصف الحساب."
       },
       "l1": {
         "ru": "Пересобрала ленту как сезонный лукбук: одна палитра, один свет, одна рука",
-        "en": "Recast the feed as a seasonal lookbook: one palette, one light, one hand"
+        "en": "Recast the feed as a seasonal lookbook: one palette, one light, one hand",
+        "ar": "أعدت بناء الحساب ككتاب مظهر موسمي: لوحة ألوان واحدة، إضاءة واحدة، يد واحدة"
       },
       "l2": {
         "ru": "Кастинг моделей, стилистика и режиссура съёмок вокруг ивентов бутика",
-        "en": "Casting, styling and shoot direction around the boutique's own occasions"
+        "en": "Casting, styling and shoot direction around the boutique's own occasions",
+        "ar": "اختيار العارضات والتنسيق وإخراج التصوير حول مناسبات البوتيك نفسه"
       },
       "l3": {
         "ru": "Reels под ключ: идея, сценарий, съёмка, монтаж",
-        "en": "Reels end to end: concept, script, shoot, edit"
+        "en": "Reels end to end: concept, script, shoot, edit",
+        "ar": "ريلز من الألف إلى الياء: الفكرة والسيناريو والتصوير والمونتاج"
       },
       "f1": {
         "ru": "органических просмотров",
-        "en": "organic views"
+        "en": "organic views",
+        "ar": "مشاهدة عضوية"
       },
       "f2": {
         "ru": "подписчиков",
-        "en": "followers"
+        "en": "followers",
+        "ar": "متابع"
       },
       "f3": {
         "ru": "с одного Reel",
-        "en": "from one Reel"
+        "en": "from one Reel",
+        "ar": "من ريلز واحد"
       }
     },
     "w2": {
       "pain": {
         "ru": "«У меня нет времени на соцсети»",
-        "en": "“I have no time for social media.”"
+        "en": "“I have no time for social media.”",
+        "ar": "«ليس لدي وقت للسوشال ميديا»"
       },
       "tag": {
         "ru": "Бексултан Пернеш · юрист по визам в Дубае",
-        "en": "Beksultan Pernesh · Dubai visa lawyer"
+        "en": "Beksultan Pernesh · Dubai visa lawyer",
+        "ar": "بيكسلطان بيرنيش · محامي تأشيرات في دبي"
       },
       "h": {
         "ru": "Ни одного дня в кадре.",
-        "en": "Not One Day on Camera."
+        "en": "Not One Day on Camera.",
+        "ar": "ولا يوم واحد أمام الكاميرا."
       },
       "l1": {
         "ru": "Клиент не хотел сниматься: лицом аккаунта стал его AI-аватар",
-        "en": "The client didn't want to film, so his AI avatar became the face of the account"
+        "en": "The client didn't want to film, so his AI avatar became the face of the account",
+        "ar": "العميل لم يرغب بالتصوير، فصار الأفاتار بالذكاء الاصطناعي وجه الحساب"
       },
       "l2": {
         "ru": "Весь цикл на мне: стратегия, контент-план на месяц, сценарии, монтаж, публикация",
-        "en": "The full cycle sits with me: strategy, a monthly content plan, scripts, edit, publishing"
+        "en": "The full cycle sits with me: strategy, a monthly content plan, scripts, edit, publishing",
+        "ar": "الدورة كاملة عندي: الاستراتيجية وخطة المحتوى الشهرية والسيناريوهات والمونتاج والنشر"
       },
       "l3": {
         "ru": "Регулярные выходы по графику: аккаунт не ждёт его расписания",
-        "en": "A standing publishing rhythm, so the account never waits on his calendar"
+        "en": "A standing publishing rhythm, so the account never waits on his calendar",
+        "ar": "إيقاع نشر ثابت، فالحساب لا ينتظر جدول مواعيده"
       },
       "f1": {
         "ru": "просмотров в месяц",
-        "en": "monthly views"
+        "en": "monthly views",
+        "ar": "مشاهدة شهرياً"
       },
       "note": {
         "ru": "Первые горячие входящие заявки на услуги",
-        "en": "First hot inbound enquiries"
+        "en": "First hot inbound enquiries",
+        "ar": "أولى الطلبات الجادة الواردة"
       }
     },
     "w3": {
       "pain": {
         "ru": "«Мне нужны не лайки, а клиенты»",
-        "en": "“I need clients, not likes.”"
+        "en": "“I need clients, not likes.”",
+        "ar": "«أريد عملاء، لا إعجابات»"
       },
       "tag": {
         "ru": "Proffer.ae · онлайн-платформа недвижимости",
-        "en": "Proffer.ae · online real estate platform"
+        "en": "Proffer.ae · online real estate platform",
+        "ar": "Proffer.ae · منصة عقارات إلكترونية"
       },
       "h": {
         "ru": "Рост соцсетей и лидогенерация",
-        "en": "Social Growth & Lead Generation"
+        "en": "Social Growth & Lead Generation",
+        "ar": "نمو السوشال ميديا وجلب العملاء"
       },
       "l1": {
         "ru": "Reels-стратегия с живыми людьми + брендовый подкаст",
-        "en": "Reels-first strategy with real people + a branded podcast"
+        "en": "Reels-first strategy with real people + a branded podcast",
+        "ar": "استراتيجية قائمة على الريلز بوجوه حقيقية، مع بودكاست للعلامة"
       },
       "l2": {
         "ru": "AI-маскот Proffer-man: лицо бренда",
-        "en": "An AI mascot, Proffer-man, as the face of the brand"
+        "en": "An AI mascot, Proffer-man, as the face of the brand",
+        "ar": "تميمة بالذكاء الاصطناعي باسم Proffer-man كوجه للعلامة"
       },
       "l3": {
         "ru": "Собрала и вела воронку лидов в Facebook Ads",
-        "en": "Built and managed the Facebook Ads lead funnel"
+        "en": "Built and managed the Facebook Ads lead funnel",
+        "ar": "بنيت وأدرت مسار العملاء المحتملين عبر إعلانات فيسبوك"
       },
       "r1c": {
         "ru": "лидов по 80 AED за лид",
-        "en": "leads at AED 80 per lead"
+        "en": "leads at AED 80 per lead",
+        "ar": "عميل محتمل بكلفة 80 درهماً للعميل"
       },
       "m1c": {
         "ru": "охват",
-        "en": "reach"
+        "en": "reach",
+        "ar": "وصول"
       },
       "m2c": {
         "ru": "визитов профиля",
-        "en": "profile visits"
+        "en": "profile visits",
+        "ar": "زيارة للملف الشخصي"
       },
       "m3c": {
         "ru": "кликов по ссылке",
-        "en": "link clicks"
+        "en": "link clicks",
+        "ar": "نقرة على الرابط"
       },
       "note": {
         "ru": "67 → 1,673 подписчиков, органика",
-        "en": "67 → 1,673 followers, organic"
+        "en": "67 → 1,673 followers, organic",
+        "ar": "من 67 إلى 1,673 متابعاً، عضوياً"
       }
     },
     "w5": {
       "pain": {
         "ru": "«Я не знаю, что снимать»",
-        "en": "“I don’t know what to post.”"
+        "en": "“I don’t know what to post.”",
+        "ar": "«لا أعرف ماذا أصوّر»"
       },
       "tag": {
         "ru": "Бренд доставки еды · Дубай",
-        "en": "Food delivery brand · Dubai"
+        "en": "Food delivery brand · Dubai",
+        "ar": "علامة توصيل طعام · دبي"
       },
       "h": {
         "ru": "Запуск с нуля",
-        "en": "Launched from Scratch"
+        "en": "Launched from Scratch",
+        "ar": "إطلاق من الصفر"
       },
       "l1": {
         "ru": "Бренд пришёл с нулём: ни концепции, ни кадров, ни понимания что снимать",
-        "en": "The brand arrived with nothing: no concept, no frames, no idea what to film"
+        "en": "The brand arrived with nothing: no concept, no frames, no idea what to film",
+        "ar": "العلامة جاءت بلا شيء: بلا مفهوم ولا لقطات ولا فكرة عمّا تصوّره"
       },
       "l2": {
         "ru": "Собрала визуальную концепцию и мудборд: цвета, типографика, тон",
-        "en": "Built the visual concept and moodboard: colours, typography, tone of voice"
+        "en": "Built the visual concept and moodboard: colours, typography, tone of voice",
+        "ar": "بنيت المفهوم البصري واللوحة المرجعية: الألوان والخطوط ونبرة الصوت"
       },
       "l3": {
         "ru": "Шаблоны постов, сторис, обложки хайлайтов и Reels: система, а не разовые посты",
-        "en": "Post templates, story visuals, highlight covers and Reels: a system, not one-off posts"
+        "en": "Post templates, story visuals, highlight covers and Reels: a system, not one-off posts",
+        "ar": "قوالب منشورات وستوريز وأغلفة هايلايت وريلز: نظام، لا منشورات متفرقة"
       }
     },
     "work": {
       "eyebrow": {
         "ru": "Кейсы",
-        "en": "Case studies"
+        "en": "Case studies",
+        "ar": "دراسات حالة"
       },
       "h2": {
         "ru": "С чем приходят. И что получают.",
-        "en": "What they come with. What they leave with."
+        "en": "What they come with. What they leave with.",
+        "ar": "بماذا يأتون. وبماذا يخرجون."
       },
       "pdf": {
         "ru": "Смотреть полное портфолио (PDF)",
-        "en": "View Full Portfolio (PDF)"
+        "en": "View Full Portfolio (PDF)",
+        "ar": "عرض الملف الكامل (PDF)"
       }
     },
     "w6": {
       "pain": {
         "ru": "«Мой бренд про искусство, а лента про товар»",
-        "en": "“My brand is about art, but the feed is about product.”"
+        "en": "“My brand is about art, but the feed is about product.”",
+        "ar": "«علامتي عن الفن، والحساب عن المنتج»"
       },
       "tag": {
         "ru": "ARTITUDE Home · ароматы для дома, Дубай",
-        "en": "ARTITUDE Home · home fragrance, Dubai"
+        "en": "ARTITUDE Home · home fragrance, Dubai",
+        "ar": "ARTITUDE Home · عطور المنزل، دبي"
       },
       "h": {
         "ru": "Арт-направление для дома ароматов",
-        "en": "Art Direction for a Fragrance House"
+        "en": "Art Direction for a Fragrance House",
+        "ar": "إدارة فنية لدار عطور منزلية"
       },
       "l1": {
         "ru": "Креативное направление и визуальные коды бренда: свет, фактуры, сезонные истории",
-        "en": "Creative direction and the brand’s visual codes: light, texture, seasonal stories"
+        "en": "Creative direction and the brand’s visual codes: light, texture, seasonal stories",
+        "ar": "إدارة إبداعية وأكواد بصرية للعلامة: الضوء والملمس والقصص الموسمية"
       },
       "l2": {
         "ru": "Форматы вокруг художников бренда: работа художника и продукт в одном кадре",
-        "en": "Artist-led formats: the artist’s own work and the product in one frame"
+        "en": "Artist-led formats: the artist’s own work and the product in one frame",
+        "ar": "صيغ يقودها فنانو العلامة: عمل الفنان والمنتج في لقطة واحدة"
       },
       "l3": {
         "ru": "Съёмочные сценарии и продакшн-план на месяц, ежемесячный отчёт по метрикам",
-        "en": "Shoot scripts and a monthly production plan, with a performance report each month"
+        "en": "Shoot scripts and a monthly production plan, with a performance report each month",
+        "ar": "سيناريوهات تصوير وخطة إنتاج شهرية، مع تقرير أداء كل شهر"
       }
     }
   },

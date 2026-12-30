@@ -37,24 +37,28 @@ collections:
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "h2"
                     label: "h2"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "lede"
                     label: "lede"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: text }
                       - { name: en, label: "EN", widget: text }
+                      - { name: ar, label: "AR", widget: text, required: false }
                   - name: "quote"
                     label: "quote"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: text }
                       - { name: en, label: "EN", widget: text }
+                      - { name: ar, label: "AR", widget: text, required: false }
               - name: brand
                 label: "Шапка сайта (имя и роль)"
                 widget: object
@@ -66,12 +70,14 @@ collections:
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "role"
                     label: "role"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
               - name: ct
                 label: "Контакты"
                 widget: object
@@ -83,36 +89,42 @@ collections:
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "h2"
                     label: "h2"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "ig"
                     label: "ig"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "lede"
                     label: "lede"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: text }
                       - { name: en, label: "EN", widget: text }
+                      - { name: ar, label: "AR", widget: text, required: false }
                   - name: "mail"
                     label: "mail"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "tg"
                     label: "tg"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
               - name: cta
                 label: "Кнопки"
                 widget: object
@@ -124,18 +136,21 @@ collections:
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "tg"
                     label: "tg"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "wa"
                     label: "wa"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
               - name: f
                 label: "Форма заявки"
                 widget: object
@@ -147,78 +162,91 @@ collections:
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "msg"
                     label: "msg"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "n1"
                     label: "n1"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "n2"
                     label: "n2"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "n3"
                     label: "n3"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "n4"
                     label: "n4"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "n5"
                     label: "n5"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "n6"
                     label: "n6"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "name"
                     label: "name"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "niche"
                     label: "niche"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "note"
                     label: "note"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "send"
                     label: "send"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "sent"
                     label: "sent"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
               - name: foot
                 label: "Подвал"
                 widget: object
@@ -230,6 +258,7 @@ collections:
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
               - name: hero
                 label: "Главный экран"
                 widget: object
@@ -241,18 +270,21 @@ collections:
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "h1"
                     label: "h1"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: text }
                       - { name: en, label: "EN", widget: text }
+                      - { name: ar, label: "AR", widget: text, required: false }
                   - name: "lede"
                     label: "lede"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: text }
                       - { name: en, label: "EN", widget: text }
+                      - { name: ar, label: "AR", widget: text, required: false }
               - name: nav
                 label: "Меню"
                 widget: object
@@ -264,30 +296,35 @@ collections:
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "contact"
                     label: "contact"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "pricing"
                     label: "pricing"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "services"
                     label: "services"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "work"
                     label: "work"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
               - name: p1
                 label: "Тариф Essential (4 990)"
                 widget: object
@@ -299,42 +336,49 @@ collections:
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "f0"
                     label: "f0"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "f1"
                     label: "f1"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "f2"
                     label: "f2"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "f3"
                     label: "f3"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "f4"
                     label: "f4"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "for"
                     label: "for"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: text }
                       - { name: en, label: "EN", widget: text }
+                      - { name: ar, label: "AR", widget: text, required: false }
               - name: p2
                 label: "Тариф Growth (6 990)"
                 widget: object
@@ -346,54 +390,63 @@ collections:
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "f0"
                     label: "f0"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "f1"
                     label: "f1"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "f2"
                     label: "f2"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "f3"
                     label: "f3"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "f4"
                     label: "f4"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "f5"
                     label: "f5"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "f6"
                     label: "f6"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "for"
                     label: "for"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: text }
                       - { name: en, label: "EN", widget: text }
+                      - { name: ar, label: "AR", widget: text, required: false }
               - name: p3
                 label: "Тариф Full Funnel"
                 widget: object
@@ -405,48 +458,56 @@ collections:
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "f1"
                     label: "f1"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "f2"
                     label: "f2"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "f3"
                     label: "f3"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "f4"
                     label: "f4"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "f5"
                     label: "f5"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "f6"
                     label: "f6"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "for"
                     label: "for"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: text }
                       - { name: en, label: "EN", widget: text }
+                      - { name: ar, label: "AR", widget: text, required: false }
               - name: pr
                 label: "Тарифы — заголовки"
                 widget: object
@@ -458,36 +519,42 @@ collections:
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "h2"
                     label: "h2"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "lede"
                     label: "lede"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: text }
                       - { name: en, label: "EN", widget: text }
+                      - { name: ar, label: "AR", widget: text, required: false }
                   - name: "note"
                     label: "note"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: text }
                       - { name: en, label: "EN", widget: text }
+                      - { name: ar, label: "AR", widget: text, required: false }
                   - name: "per"
                     label: "per"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "pop"
                     label: "pop"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
               - name: proc
                 label: "Как я работаю (5 шагов)"
                 widget: object
@@ -499,72 +566,84 @@ collections:
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "1t"
                     label: "1t"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "2d"
                     label: "2d"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "2t"
                     label: "2t"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "3d"
                     label: "3d"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "3t"
                     label: "3t"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "4d"
                     label: "4d"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: text }
                       - { name: en, label: "EN", widget: text }
+                      - { name: ar, label: "AR", widget: text, required: false }
                   - name: "4t"
                     label: "4t"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "5d"
                     label: "5d"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: text }
                       - { name: en, label: "EN", widget: text }
+                      - { name: ar, label: "AR", widget: text, required: false }
                   - name: "5t"
                     label: "5t"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "eyebrow"
                     label: "eyebrow"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "h2"
                     label: "h2"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
               - name: stat
                 label: "Подписи к цифрам под главным экраном"
                 widget: object
@@ -576,24 +655,28 @@ collections:
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "reach"
                     label: "reach"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "reels"
                     label: "essential"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "views"
                     label: "views"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
               - name: strip
                 label: "Полоса итогов под кейсами (подписи)"
                 widget: object
@@ -605,18 +688,21 @@ collections:
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "s2"
                     label: "s2"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "s3"
                     label: "s3"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
               - name: svc
                 label: "Услуги (5 направлений)"
                 widget: object
@@ -628,72 +714,84 @@ collections:
                     fields:
                       - { name: ru, label: "RU", widget: text }
                       - { name: en, label: "EN", widget: text }
+                      - { name: ar, label: "AR", widget: text, required: false }
                   - name: "1t"
                     label: "1t"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "2d"
                     label: "2d"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: text }
                       - { name: en, label: "EN", widget: text }
+                      - { name: ar, label: "AR", widget: text, required: false }
                   - name: "2t"
                     label: "2t"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "3d"
                     label: "3d"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "3t"
                     label: "3t"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "4d"
                     label: "4d"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: text }
                       - { name: en, label: "EN", widget: text }
+                      - { name: ar, label: "AR", widget: text, required: false }
                   - name: "4t"
                     label: "4t"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "5d"
                     label: "5d"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: text }
                       - { name: en, label: "EN", widget: text }
+                      - { name: ar, label: "AR", widget: text, required: false }
                   - name: "5t"
                     label: "5t"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "eyebrow"
                     label: "eyebrow"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "h2"
                     label: "h2"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
               - name: tick
                 label: "Бегущая строка ниш"
                 widget: object
@@ -705,18 +803,21 @@ collections:
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "t2"
                     label: "t2"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "t3"
                     label: "t3"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
               - name: w1
                 label: "Кейс 1 — Цветочный бутик"
                 widget: object
@@ -728,54 +829,63 @@ collections:
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "tag"
                     label: "tag"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "h"
                     label: "h"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "l1"
                     label: "l1"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "l2"
                     label: "l2"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "l3"
                     label: "l3"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "f1"
                     label: "f1"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "f2"
                     label: "f2"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "f3"
                     label: "f3"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
               - name: w2
                 label: "Кейс 2 — Юрист (AI-аватар)"
                 widget: object
@@ -787,48 +897,56 @@ collections:
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "tag"
                     label: "tag"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "h"
                     label: "h"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "l1"
                     label: "l1"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "l2"
                     label: "l2"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "l3"
                     label: "l3"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "f1"
                     label: "f1"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "note"
                     label: "note"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
               - name: w3
                 label: "Кейс 3 — Proffer.ae"
                 widget: object
@@ -840,66 +958,77 @@ collections:
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "tag"
                     label: "tag"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "h"
                     label: "h"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "l1"
                     label: "l1"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "l2"
                     label: "l2"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "l3"
                     label: "l3"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "r1c"
                     label: "r1c"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "m1c"
                     label: "m1c"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "m2c"
                     label: "m2c"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "m3c"
                     label: "m3c"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "note"
                     label: "note"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
               - name: w5
                 label: "Кейс 5 — Доставка еды (визуальный)"
                 widget: object
@@ -911,36 +1040,42 @@ collections:
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "tag"
                     label: "tag"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "h"
                     label: "h"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "l1"
                     label: "l1"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "l2"
                     label: "l2"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "l3"
                     label: "l3"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
               - name: work
                 label: "Работы: заголовок и кнопка PDF"
                 widget: object
@@ -952,18 +1087,21 @@ collections:
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "h2"
                     label: "h2"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "pdf"
                     label: "pdf"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
               - name: w6
                 label: "Кейс — ARTITUDE Home"
                 widget: object
@@ -975,36 +1113,42 @@ collections:
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "tag"
                     label: "tag"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "h"
                     label: "h"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "l1"
                     label: "l1"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "l2"
                     label: "l2"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
                   - name: "l3"
                     label: "l3"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
+                      - { name: ar, label: "AR", widget: string, required: false }
           - name: nums
             label: "Цифры главного экрана"
             widget: object
