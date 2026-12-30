@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Generate og.jpg (1200x630) and favicons for smm-dubai.com."""
+"""og.jpg (1200x630) and favicons in the Petrol & Terracotta palette."""
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 TOOLS = ROOT / "tools"
-CREAM, NAVY, PINK, BLACK = "#F1ECE3", "#1F2B48", "#D6A8B4", "#1A1A1A"
+CREAM, PETROL, TERRA, BLACK = "#EDE1CE", "#1E3A35", "#C08457", "#13100E"
 
 def font(name, size, variation=None):
     f = ImageFont.truetype(str(TOOLS / name), size)
@@ -21,10 +21,10 @@ d = ImageDraw.Draw(og)
 
 # watermark "a"
 wm_f = font("Italianno.ttf", 620)
-d.text((-40, -140), "a", font=wm_f, fill=(43, 36, 38))
+d.text((-40, -140), "a", font=wm_f, fill=(46, 33, 24))
 
 # portrait in arch on the right
-p = Image.open(ROOT / "img" / "hero.jpg").convert("RGB")
+p = Image.open(ROOT / "img" / "hero-v3.jpg").convert("RGB")
 pw, ph = 380, 520
 p = ImageOps.fit(p, (pw, ph), Image.LANCZOS, centering=(0.5, 0.25))
 mask = Image.new("L", (pw, ph), 0)
@@ -42,9 +42,9 @@ name_f = font("CormorantGaramond.ttf", 86, "Medium")
 d.text((90, 205), "Ailina Sabirova", font=name_f, fill=CREAM)
 sub_f = font("Manrope.ttf", 30, "SemiBold")
 d.text((92, 320), "SMM  ·  DIGITAL MARKETING  ·  AI", font=sub_f, fill=CREAM)
-d.text((92, 372), "DUBAI, UAE", font=sub_f, fill=PINK)
+d.text((92, 372), "DUBAI, UAE", font=sub_f, fill=TERRA)
 site_f = font("Manrope.ttf", 26, "Medium")
-d.text((92, 500), "smm-dubai.com", font=site_f, fill=PINK)
+d.text((92, 500), "smm-dubai.com", font=site_f, fill=TERRA)
 og.save(ROOT / "og.jpg", quality=90)
 print("og.jpg", og.size)
 
