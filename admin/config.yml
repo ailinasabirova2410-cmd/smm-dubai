@@ -900,59 +900,6 @@ collections:
                     fields:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
-              - name: w4
-                label: "Кейс 4 — Etagi Dubai"
-                widget: object
-                collapsed: true
-                fields:
-                  - name: "pain"
-                    label: "pain (боль клиента)"
-                    widget: object
-                    fields:
-                      - { name: ru, label: "RU", widget: string }
-                      - { name: en, label: "EN", widget: string }
-                  - name: "tag"
-                    label: "tag"
-                    widget: object
-                    fields:
-                      - { name: ru, label: "RU", widget: string }
-                      - { name: en, label: "EN", widget: string }
-                  - name: "h"
-                    label: "h"
-                    widget: object
-                    fields:
-                      - { name: ru, label: "RU", widget: string }
-                      - { name: en, label: "EN", widget: string }
-                  - name: "l1"
-                    label: "l1"
-                    widget: object
-                    fields:
-                      - { name: ru, label: "RU", widget: string }
-                      - { name: en, label: "EN", widget: string }
-                  - name: "l2"
-                    label: "l2"
-                    widget: object
-                    fields:
-                      - { name: ru, label: "RU", widget: string }
-                      - { name: en, label: "EN", widget: string }
-                  - name: "l3"
-                    label: "l3"
-                    widget: object
-                    fields:
-                      - { name: ru, label: "RU", widget: string }
-                      - { name: en, label: "EN", widget: string }
-                  - name: "r1c"
-                    label: "r1c"
-                    widget: object
-                    fields:
-                      - { name: ru, label: "RU", widget: string }
-                      - { name: en, label: "EN", widget: string }
-                  - name: "note"
-                    label: "note"
-                    widget: object
-                    fields:
-                      - { name: ru, label: "RU", widget: string }
-                      - { name: en, label: "EN", widget: string }
               - name: w5
                 label: "Кейс 5 — Доставка еды (визуальный)"
                 widget: object
@@ -1013,6 +960,47 @@ collections:
                       - { name: en, label: "EN", widget: string }
                   - name: "pdf"
                     label: "pdf"
+                    widget: object
+                    fields:
+                      - { name: ru, label: "RU", widget: string }
+                      - { name: en, label: "EN", widget: string }
+              - name: w6
+                label: "Кейс — ARTITUDE Home"
+                widget: object
+                collapsed: true
+                fields:
+                  - name: "pain"
+                    label: "pain (боль клиента)"
+                    widget: object
+                    fields:
+                      - { name: ru, label: "RU", widget: string }
+                      - { name: en, label: "EN", widget: string }
+                  - name: "tag"
+                    label: "tag"
+                    widget: object
+                    fields:
+                      - { name: ru, label: "RU", widget: string }
+                      - { name: en, label: "EN", widget: string }
+                  - name: "h"
+                    label: "h"
+                    widget: object
+                    fields:
+                      - { name: ru, label: "RU", widget: string }
+                      - { name: en, label: "EN", widget: string }
+                  - name: "l1"
+                    label: "l1"
+                    widget: object
+                    fields:
+                      - { name: ru, label: "RU", widget: string }
+                      - { name: en, label: "EN", widget: string }
+                  - name: "l2"
+                    label: "l2"
+                    widget: object
+                    fields:
+                      - { name: ru, label: "RU", widget: string }
+                      - { name: en, label: "EN", widget: string }
+                  - name: "l3"
+                    label: "l3"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
@@ -1107,7 +1095,9 @@ collections:
               - { name: flo1, label: "Кейс 1 — лукбук, кадр 1", widget: image, allow_multiple: false }
               - { name: flo2, label: "Кейс 1 — лукбук, кадр 2 (центр)", widget: image, allow_multiple: false }
               - { name: flo3, label: "Кейс 1 — лукбук, кадр 3", widget: image, allow_multiple: false }
-              - { name: lawyer, label: "Кейс 2 — юрист", widget: image, allow_multiple: false }
+              - { name: art1, label: "ARTITUDE — кадр 1", widget: image, allow_multiple: false }
+              - { name: art2, label: "ARTITUDE — кадр 2 (центр)", widget: image, allow_multiple: false }
+              - { name: art3, label: "ARTITUDE — кадр 3", widget: image, allow_multiple: false }
+              - { name: lawyer, label: "Кейс — юрист", widget: image, allow_multiple: false }
               - { name: proffer, label: "Кейс 3 — Proffer", widget: image, allow_multiple: false }
-              - { name: etagi, label: "Кейс 4 — Etagi", widget: image, allow_multiple: false }
               - { name: food, label: "Кейс 5 — доставка еды", widget: image, allow_multiple: false }

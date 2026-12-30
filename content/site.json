@@ -374,8 +374,8 @@
         "en": "organic views"
       },
       "s2": {
-        "ru": "лидов по 80 AED за лид",
-        "en": "leads at AED 80/lead"
+        "ru": "лидов приведено клиентам",
+        "en": "leads delivered to clients"
       },
       "s3": {
         "ru": "Reels снято и упаковано",
@@ -564,40 +564,6 @@
         "en": "67 → 1,673 followers, organic"
       }
     },
-    "w4": {
-      "pain": {
-        "ru": "«Реклама идёт, а заявки дорогие»",
-        "en": "“Ads are running and leads cost too much.”"
-      },
-      "tag": {
-        "ru": "Etagi Dubai · агентство недвижимости",
-        "en": "Etagi Dubai · real estate agency"
-      },
-      "h": {
-        "ru": "Reels и платный контент",
-        "en": "Reels & Paid Content System"
-      },
-      "l1": {
-        "ru": "Полный визуальный ребрендинг профиля",
-        "en": "Full visual rebranding of the profile"
-      },
-      "l2": {
-        "ru": "Конверсионные сценарии Reels под платную рекламу",
-        "en": "High-converting Reels scripts for paid advertising"
-      },
-      "l3": {
-        "ru": "Новый видеоформат для таргета",
-        "en": "A new video format for targeting"
-      },
-      "r1c": {
-        "ru": "подписчиков",
-        "en": "followers"
-      },
-      "note": {
-        "ru": "Цена лида снизилась на 30%",
-        "en": "Cost per lead down 30%"
-      }
-    },
     "w5": {
       "pain": {
         "ru": "«Я не знаю, что снимать»",
@@ -636,6 +602,32 @@
       "pdf": {
         "ru": "Смотреть полное портфолио (PDF)",
         "en": "View Full Portfolio (PDF)"
+      }
+    },
+    "w6": {
+      "pain": {
+        "ru": "«Мой бренд про искусство, а лента про товар»",
+        "en": "“My brand is about art, but the feed is about product.”"
+      },
+      "tag": {
+        "ru": "ARTITUDE Home · ароматы для дома, Дубай",
+        "en": "ARTITUDE Home · home fragrance, Dubai"
+      },
+      "h": {
+        "ru": "Арт-направление для дома ароматов",
+        "en": "Art Direction for a Fragrance House"
+      },
+      "l1": {
+        "ru": "Креативное направление и визуальные коды бренда: свет, фактуры, сезонные истории",
+        "en": "Creative direction and the brand’s visual codes: light, texture, seasonal stories"
+      },
+      "l2": {
+        "ru": "Форматы вокруг художников бренда: работа художника и продукт в одном кадре",
+        "en": "Artist-led formats: the artist’s own work and the product in one frame"
+      },
+      "l3": {
+        "ru": "Съёмочные сценарии и продакшн-план на месяц, ежемесячный отчёт по метрикам",
+        "en": "Shoot scripts and a monthly production plan, with a performance report each month"
       }
     }
   },
@@ -683,9 +675,11 @@
     "flo1": "img/floberry-1.jpg",
     "flo2": "img/floberry-2.jpg",
     "flo3": "img/floberry-3.jpg",
+    "art1": "img/artitude-1.jpg",
+    "art2": "img/artitude-2.jpg",
+    "art3": "img/artitude-3.jpg",
     "lawyer": "img/lawyer-studio.jpg",
     "proffer": "img/proffer.jpg",
-    "etagi": "img/etagi.jpg",
     "food": "img/food.jpg"
   }
 }
