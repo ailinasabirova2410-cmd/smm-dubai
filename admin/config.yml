@@ -289,7 +289,7 @@ collections:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
               - name: p1
-                label: "Тариф Reels Pack"
+                label: "Тариф Essential (4 990)"
                 widget: object
                 collapsed: true
                 fields:
@@ -336,7 +336,7 @@ collections:
                       - { name: ru, label: "RU", widget: text }
                       - { name: en, label: "EN", widget: text }
               - name: p2
-                label: "Тариф Growth"
+                label: "Тариф Growth (6 990)"
                 widget: object
                 collapsed: true
                 fields:
@@ -447,53 +447,6 @@ collections:
                     fields:
                       - { name: ru, label: "RU", widget: text }
                       - { name: en, label: "EN", widget: text }
-              - name: p4
-                label: "Тариф Studio (7 000)"
-                widget: object
-                collapsed: true
-                fields:
-                  - name: "pain"
-                    label: "pain (боль клиента)"
-                    widget: object
-                    fields:
-                      - { name: ru, label: "RU", widget: string }
-                      - { name: en, label: "EN", widget: string }
-                  - name: "for"
-                    label: "for"
-                    widget: object
-                    fields:
-                      - { name: ru, label: "RU", widget: string }
-                      - { name: en, label: "EN", widget: string }
-                  - name: "f0"
-                    label: "f0"
-                    widget: object
-                    fields:
-                      - { name: ru, label: "RU", widget: string }
-                      - { name: en, label: "EN", widget: string }
-                  - name: "f1"
-                    label: "f1"
-                    widget: object
-                    fields:
-                      - { name: ru, label: "RU", widget: string }
-                      - { name: en, label: "EN", widget: string }
-                  - name: "f2"
-                    label: "f2"
-                    widget: object
-                    fields:
-                      - { name: ru, label: "RU", widget: string }
-                      - { name: en, label: "EN", widget: string }
-                  - name: "f3"
-                    label: "f3"
-                    widget: object
-                    fields:
-                      - { name: ru, label: "RU", widget: string }
-                      - { name: en, label: "EN", widget: string }
-                  - name: "f4"
-                    label: "f4"
-                    widget: object
-                    fields:
-                      - { name: ru, label: "RU", widget: string }
-                      - { name: en, label: "EN", widget: string }
               - name: pr
                 label: "Тарифы — заголовки"
                 widget: object
@@ -630,7 +583,7 @@ collections:
                       - { name: ru, label: "RU", widget: string }
                       - { name: en, label: "EN", widget: string }
                   - name: "reels"
-                    label: "reels"
+                    label: "essential"
                     widget: object
                     fields:
                       - { name: ru, label: "RU", widget: string }
@@ -1066,7 +1019,7 @@ collections:
             widget: object
             collapsed: true
             fields:
-              - name: reels
+              - name: essential
                 label: "Reels Pack"
                 widget: object
                 fields:
@@ -1089,28 +1042,6 @@ collections:
                       - { name: old, label: "Старая (зачёркнутая)", widget: number, value_type: int }
                       - { name: new, label: "Актуальная", widget: number, value_type: int }
               - name: growth
-                label: "Growth"
-                widget: object
-                fields:
-                  - name: AED
-                    label: "AED"
-                    widget: object
-                    fields:
-                      - { name: old, label: "Старая (зачёркнутая)", widget: number, value_type: int }
-                      - { name: new, label: "Актуальная", widget: number, value_type: int }
-                  - name: USD
-                    label: "USD"
-                    widget: object
-                    fields:
-                      - { name: old, label: "Старая (зачёркнутая)", widget: number, value_type: int }
-                      - { name: new, label: "Актуальная", widget: number, value_type: int }
-                  - name: RUB
-                    label: "RUB"
-                    widget: object
-                    fields:
-                      - { name: old, label: "Старая (зачёркнутая)", widget: number, value_type: int }
-                      - { name: new, label: "Актуальная", widget: number, value_type: int }
-              - name: studio
                 label: "Growth"
                 widget: object
                 fields:

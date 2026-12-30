@@ -166,54 +166,58 @@
     },
     "p1": {
       "pain": {
-        "ru": "«Я не знаю, что снимать»",
-        "en": "“I don’t know what to post.”"
-      },
-      "f0": {
-        "ru": "8 отредактированных видеороликов в месяц",
-        "en": "8 edited videos a month"
-      },
-      "f1": {
-        "ru": "Контент-план на месяц: рубрики, темы, форматы",
-        "en": "A monthly content plan: pillars, topics, formats"
-      },
-      "f2": {
-        "ru": "Концепции, сценарии, референсы и ТЗ для съёмки",
-        "en": "Concepts, scripts, references and production briefs"
-      },
-      "f3": {
-        "ru": "Виральные и продающие механики внутри рубрик",
-        "en": "Viral and sales-driven mechanics inside each format"
-      },
-      "f4": {
-        "ru": "AI-инструменты и автоматизация контент-процессов",
-        "en": "AI tools and content process automation"
+        "ru": "«У меня нет времени на соцсети»",
+        "en": "“I have no time for social media.”"
       },
       "for": {
-        "ru": "Контент-система и готовые ролики, когда снимать некогда и непонятно что.",
-        "en": "A content system and finished videos, for when there’s no time and no idea what to film."
+        "ru": "Полная ответственность за Instagram: контент, график, публикация. Вы не заходите в процесс.",
+        "en": "Full ownership of Instagram: content, schedule, publishing. You stay out of the process."
+      },
+      "f0": {
+        "ru": "15 единиц контента в месяц",
+        "en": "15 content pieces a month"
+      },
+      "f1": {
+        "ru": "Только Instagram",
+        "en": "Instagram only"
+      },
+      "f2": {
+        "ru": "Ежедневные Stories",
+        "en": "Daily Stories"
+      },
+      "f3": {
+        "ru": "Съёмка на телефон и монтаж видео",
+        "en": "Phone shooting and video editing"
+      },
+      "f4": {
+        "ru": "Понятная метрика: отчёт каждый месяц",
+        "en": "Clear metrics: a report every month"
       },
       "f5": {
-        "ru": "Площадки: Instagram / TikTok / LinkedIn",
-        "en": "Platforms: Instagram / TikTok / LinkedIn"
+        "ru": "Полная ответственность за аккаунт и выход контента",
+        "en": "Full ownership of the account and of what goes out"
       }
     },
     "p2": {
       "pain": {
-        "ru": "«У меня нет времени на соцсети»",
-        "en": "“I have no time for social media.”"
+        "ru": "«Одного Instagram нам уже мало»",
+        "en": "“Instagram alone is no longer enough.”"
+      },
+      "for": {
+        "ru": "Все площадки и вся система: стратегия, контент, дистрибуция и оптимизация.",
+        "en": "Every platform and the whole system: strategy, content, distribution and optimization."
       },
       "f0": {
-        "ru": "15 отредактированных видеороликов в месяц",
-        "en": "15 edited videos a month"
+        "ru": "25 единиц контента в месяц",
+        "en": "25 content pieces a month"
       },
       "f1": {
-        "ru": "Контент-план на месяц вперёд",
-        "en": "A content plan a month ahead"
+        "ru": "Instagram, TikTok и LinkedIn",
+        "en": "Instagram, TikTok and LinkedIn"
       },
       "f2": {
-        "ru": "Ежедневные Stories и стратегический сторителлинг",
-        "en": "Daily Stories and strategic storytelling"
+        "ru": "Всё из Essential, включая ежедневные Stories и отчёт",
+        "en": "Everything in Essential, daily Stories and the monthly report included"
       },
       "f3": {
         "ru": "Стратегия соцсетей под цели бизнеса и рост бренда",
@@ -226,14 +230,6 @@
       "f5": {
         "ru": "Аналитика, оптимизация и AI-автоматизация",
         "en": "Analytics, optimization and AI automation"
-      },
-      "f6": {
-        "ru": "Ведение Instagram / TikTok / LinkedIn",
-        "en": "Instagram / TikTok / LinkedIn management"
-      },
-      "for": {
-        "ru": "Полное ведение: вы не заходите в процесс, аккаунт работает без вас.",
-        "en": "Full management: you stay out of the process and the account runs without you."
       }
     },
     "p3": {
@@ -274,44 +270,14 @@
         "en": "A complete marketing system built to generate demand, leads and measurable business growth."
       }
     },
-    "p4": {
-      "pain": {
-        "ru": "«Контент нужен, а снимать некому»",
-        "en": "“We need content and nobody to shoot it.”"
-      },
-      "for": {
-        "ru": "Ведение плюс регулярный продакшн: съёмку организую и веду я, с командой.",
-        "en": "Management plus regular production: I set up and run the shoot, with a crew."
-      },
-      "f0": {
-        "ru": "20 отредактированных видеороликов в месяц",
-        "en": "20 edited videos a month"
-      },
-      "f1": {
-        "ru": "Продакшн-день раз в месяц: локация, свет, команда на мне",
-        "en": "One production day a month: location, light and crew are on me"
-      },
-      "f2": {
-        "ru": "Всё из Growth: контент-план, Stories, стратегия, аналитика",
-        "en": "Everything in Growth: content plan, Stories, strategy, analytics"
-      },
-      "f3": {
-        "ru": "Креативное руководство и управление контент-процессом",
-        "en": "Creative direction and content process management"
-      },
-      "f4": {
-        "ru": "Ведение Instagram / TikTok / LinkedIn",
-        "en": "Instagram / TikTok / LinkedIn management"
-      }
-    },
     "pr": {
       "eyebrow": {
         "ru": "Тарифы",
         "en": "Pricing"
       },
       "h2": {
-        "ru": "Четыре формата работы. С понятным объёмом.",
-        "en": "Four ways to work. With a clear volume."
+        "ru": "Три формата работы. С понятным объёмом.",
+        "en": "Three ways to work. With a clear volume."
       },
       "lede": {
         "ru": "Помесячно, без долгих обязательств. Рекламный бюджет оплачивается отдельно, напрямую площадке.",
@@ -668,30 +634,20 @@
     "stat4": "300+"
   },
   "prices": {
-    "reels": {
+    "essential": {
       "AED": {
-        "old": 3500,
-        "new": 3500
-      },
-      "USD": {
-        "old": 949,
-        "new": 949
-      }
-    },
-    "growth": {
-      "AED": {
-        "old": 5000,
-        "new": 5000
+        "old": 4990,
+        "new": 4990
       },
       "USD": {
         "old": 1359,
         "new": 1359
       }
     },
-    "studio": {
+    "growth": {
       "AED": {
-        "old": 7000,
-        "new": 7000
+        "old": 6990,
+        "new": 6990
       },
       "USD": {
         "old": 1899,
