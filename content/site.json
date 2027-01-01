@@ -208,9 +208,9 @@
         "ar": "«ليس لدي وقت للسوشال ميديا»"
       },
       "for": {
-        "ru": "Полная ответственность за Instagram: контент, график, публикация. Вы не заходите в процесс.",
-        "en": "Full ownership of Instagram: content, schedule, publishing. You stay out of the process.",
-        "ar": "مسؤولية كاملة عن إنستغرام: المحتوى والجدول والنشر. أنت خارج العملية تماماً."
+        "ru": "Полная ответственность за соцсети: контент, график, публикация. Вы не заходите в процесс.",
+        "en": "Full ownership of your social media: content, schedule, publishing. You stay out of the process.",
+        "ar": "مسؤولية كاملة عن حساباتك: المحتوى والجدول والنشر. أنت خارج العملية تماماً."
       },
       "f0": {
         "ru": "15 единиц контента в месяц",
@@ -218,14 +218,14 @@
         "ar": "15 وحدة محتوى شهرياً"
       },
       "f1": {
-        "ru": "Только Instagram",
-        "en": "Instagram only",
-        "ar": "إنستغرام فقط"
+        "ru": "Все нужные площадки, контент дублируется",
+        "en": "Every platform you need, the same content across all of them",
+        "ar": "كل المنصات التي تحتاجها، والمحتوى نفسه يُنشر عليها جميعاً"
       },
       "f2": {
-        "ru": "Ежедневные Stories",
-        "en": "Daily Stories",
-        "ar": "ستوريز يومية"
+        "ru": "Ежедневные Stories, все с обработкой и сторителлингом",
+        "en": "Daily Stories, every one edited and written as a story",
+        "ar": "ستوريز يومية، كلها معالَجة ومكتوبة كسرد قصصي"
       },
       "f3": {
         "ru": "Съёмка на телефон и монтаж видео",
@@ -245,14 +245,14 @@
     },
     "p2": {
       "pain": {
-        "ru": "«Одного Instagram нам уже мало»",
-        "en": "“Instagram alone is no longer enough.”",
-        "ar": "«إنستغرام وحده لم يعد كافياً»"
+        "ru": "«Один и тот же контент везде уже не работает»",
+        "en": "“The same content everywhere has stopped working.”",
+        "ar": "«المحتوى نفسه في كل مكان لم يعد يعمل»"
       },
       "for": {
-        "ru": "Все площадки и вся система: стратегия, контент, дистрибуция и оптимизация.",
-        "en": "Every platform and the whole system: strategy, content, distribution and optimization.",
-        "ar": "كل المنصات والنظام كاملاً: استراتيجية ومحتوى وتوزيع وتحسين مستمر."
+        "ru": "Все площадки, но материал и стратегия под каждую соцсеть отдельно.",
+        "en": "Every platform, with material and a strategy built separately for each one.",
+        "ar": "كل المنصات، مع مادة واستراتيجية مبنية لكل منصة على حدة."
       },
       "f0": {
         "ru": "25 единиц контента в месяц",
@@ -260,29 +260,29 @@
         "ar": "25 وحدة محتوى شهرياً"
       },
       "f1": {
-        "ru": "Instagram, TikTok и LinkedIn",
-        "en": "Instagram, TikTok and LinkedIn",
-        "ar": "إنستغرام وتيك توك ولينكد إن"
+        "ru": "Все нужные площадки: Instagram, TikTok, LinkedIn",
+        "en": "Every platform you need: Instagram, TikTok, LinkedIn",
+        "ar": "كل المنصات التي تحتاجها: إنستغرام وتيك توك ولينكد إن"
       },
       "f2": {
-        "ru": "Всё из Essential, включая ежедневные Stories и отчёт",
-        "en": "Everything in Essential, daily Stories and the monthly report included",
-        "ar": "كل ما في باقة Essential، مع الستوريز اليومية والتقرير الشهري"
+        "ru": "Материал подбирается под каждую площадку, без дублей",
+        "en": "Material chosen for each platform, nothing duplicated",
+        "ar": "المادة تُختار لكل منصة على حدة، بلا تكرار"
       },
       "f3": {
-        "ru": "Стратегия соцсетей под цели бизнеса и рост бренда",
-        "en": "Social media strategy aligned with business goals and brand growth",
-        "ar": "استراتيجية سوشال ميديا مبنية على أهداف العمل ونمو العلامة"
+        "ru": "Отдельная стратегия для каждой соцсети",
+        "en": "A separate strategy for each social network",
+        "ar": "استراتيجية منفصلة لكل شبكة"
       },
       "f4": {
+        "ru": "Ежедневные Stories и ежемесячный отчёт",
+        "en": "Daily Stories and the monthly report",
+        "ar": "ستوريز يومية وتقرير شهري"
+      },
+      "f5": {
         "ru": "Креативное руководство и управление контент-процессом",
         "en": "Creative direction and content process management",
         "ar": "إدارة إبداعية وإدارة كاملة لعملية المحتوى"
-      },
-      "f5": {
-        "ru": "Аналитика, оптимизация и AI-автоматизация",
-        "en": "Analytics, optimization and AI automation",
-        "ar": "تحليلات وتحسين وأتمتة بالذكاء الاصطناعي"
       }
     },
     "p3": {
@@ -292,44 +292,44 @@
         "ar": "«أريد عملاء، لا إعجابات»"
       },
       "f0": {
-        "ru": "Ведение Instagram / TikTok / LinkedIn",
-        "en": "Instagram / TikTok / LinkedIn management",
-        "ar": "إدارة إنستغرام وتيك توك ولينكد إن"
+        "ru": "60 единиц контента в месяц, автоматизированное производство",
+        "en": "60 content pieces a month, produced on an automated pipeline",
+        "ar": "60 وحدة محتوى شهرياً عبر إنتاج مؤتمت"
       },
       "f1": {
-        "ru": "Исследование рынка, конкурентов и целевой аудитории",
-        "en": "Market, competitor & target audience research",
-        "ar": "دراسة السوق والمنافسين والجمهور المستهدف"
+        "ru": "30 отредактированных видеороликов со съёмками на выезде",
+        "en": "30 edited videos, filmed on location",
+        "ar": "30 فيديو مونتاجاً، مصوّرة في الموقع"
       },
       "f2": {
-        "ru": "B2B и B2C стратегия привлечения клиентов и лид-воронки",
-        "en": "B2B & B2C acquisition strategy and lead funnels",
-        "ar": "استراتيجية استقطاب B2B وB2C ومسارات العملاء المحتملين"
+        "ru": "Отдельная стратегия для каждой площадки",
+        "en": "A separate strategy for every platform",
+        "ar": "استراتيجية منفصلة لكل منصة"
       },
       "f3": {
-        "ru": "Офферы, путь клиента и стратегия конверсии в продажи",
-        "en": "Offers, customer journey & sales conversion strategy",
-        "ar": "العروض ورحلة العميل واستراتيجية التحويل إلى مبيعات"
+        "ru": "Обработка входящих заявок на всех площадках, если она нужна",
+        "en": "Handling of incoming enquiries across every platform, if you need it",
+        "ar": "معالجة الطلبات الواردة على كل المنصات، إن احتجت ذلك"
       },
       "f4": {
-        "ru": "Платное продвижение, партнёрства и аналитика эффективности",
-        "en": "Paid media, partnerships & performance analytics",
-        "ar": "إعلانات مدفوعة وشراكات وتحليل الأداء"
+        "ru": "Исследование рынка, конкурентов и целевой аудитории",
+        "en": "Market, competitor and target audience research",
+        "ar": "دراسة السوق والمنافسين والجمهور المستهدف"
       },
       "f5": {
-        "ru": "Стратегия выхода на рынок и маркетинговые кампании",
-        "en": "Go-to-market & campaign strategy",
-        "ar": "استراتيجية دخول السوق والحملات التسويقية"
+        "ru": "Платное продвижение, партнёрства и аналитика эффективности",
+        "en": "Paid media, partnerships and performance analytics",
+        "ar": "إعلانات مدفوعة وشراكات وتحليل الأداء"
       },
       "f6": {
         "ru": "Распределение маркетингового бюджета и контроль ROI",
-        "en": "Marketing budget allocation & ROI tracking",
+        "en": "Marketing budget allocation and ROI tracking",
         "ar": "توزيع ميزانية التسويق ومتابعة العائد على الاستثمار"
       },
       "for": {
-        "ru": "Полная маркетинговая система для создания спроса, привлечения лидов и роста бизнеса.",
-        "en": "A complete marketing system built to generate demand, leads and measurable business growth.",
-        "ar": "نظام تسويقي متكامل لصناعة الطلب وجلب العملاء المحتملين ونمو قابل للقياس."
+        "ru": "Контент-завод на автоматизации плюс съёмки и обработка входящих заявок.",
+        "en": "An automated content engine, plus filming and handling of incoming enquiries.",
+        "ar": "مصنع محتوى مؤتمت، مع التصوير ومعالجة الطلبات الواردة."
       }
     },
     "pr": {
@@ -344,14 +344,14 @@
         "ar": "ثلاث صيغ للعمل. بحجم واضح."
       },
       "lede": {
-        "ru": "Помесячно, без долгих обязательств. Рекламный бюджет оплачивается отдельно, напрямую площадке.",
-        "en": "Monthly, no long lock-in. Ad budget is paid separately, directly to the platform.",
-        "ar": "شهرياً وبلا التزام طويل. ميزانية الإعلانات تُدفع منفصلة ومباشرة للمنصة."
+        "ru": "Только по предоплате. Период выбираете сами: неделя, две недели или месяц. Рекламный бюджет оплачивается отдельно, напрямую площадке.",
+        "en": "Prepaid only. You choose the period: a week, two weeks or a month. Ad budget is paid separately, directly to the platform.",
+        "ar": "بالدفع المسبق فقط. أنت تختار المدة: أسبوع أو أسبوعان أو شهر. ميزانية الإعلانات تُدفع منفصلة ومباشرة للمنصة."
       },
       "note": {
-        "ru": "Цены за месяц, без рекламного бюджета. Не знаете, что выбрать? Пришлите аккаунт - скажу честно, что нужно именно вам.",
-        "en": "Prices are per month and exclude ad spend. Not sure which fits? Send your account - I'll tell you honestly which one you need.",
-        "ar": "الأسعار شهرية ولا تشمل ميزانية الإعلانات. لا تعرف أيها يناسبك؟ أرسل حسابك وسأقول لك بصراحة ما الذي تحتاجه."
+        "ru": "Цены за месяц, без рекламного бюджета. Не знаете, что выбрать? Пришлите аккаунт, скажу честно, что нужно именно вам. Нужна очная встреча, тоже пишите.",
+        "en": "Prices are per month and exclude ad spend. Not sure which fits? Send your account and I'll tell you honestly which one you need. Happy to meet in person too.",
+        "ar": "الأسعار شهرية ولا تشمل ميزانية الإعلانات. لا تعرف أيها يناسبك؟ أرسل حسابك وسأقول لك بصراحة ما الذي تحتاجه. ويسعدني اللقاء شخصياً أيضاً."
       },
       "per": {
         "ru": "в месяц",
