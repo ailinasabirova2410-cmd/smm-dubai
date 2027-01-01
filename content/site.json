@@ -344,14 +344,14 @@
         "ar": "ثلاث صيغ للعمل. بحجم واضح."
       },
       "lede": {
-        "ru": "Только по предоплате. Период выбираете сами: неделя, две недели или месяц. Рекламный бюджет оплачивается отдельно, напрямую площадке.",
-        "en": "Prepaid only. You choose the period: a week, two weeks or a month. Ad budget is paid separately, directly to the platform.",
-        "ar": "بالدفع المسبق فقط. أنت تختار المدة: أسبوع أو أسبوعان أو شهر. ميزانية الإعلانات تُدفع منفصلة ومباشرة للمنصة."
+        "ru": "Помесячно, без долгих обязательств. Рекламный бюджет оплачивается отдельно, напрямую площадке.",
+        "en": "Monthly, no long lock-in. Ad budget is paid separately, directly to the platform.",
+        "ar": "شهرياً وبلا التزام طويل. ميزانية الإعلانات تُدفع منفصلة ومباشرة للمنصة."
       },
       "note": {
-        "ru": "Цены за месяц, без рекламного бюджета. Не знаете, что выбрать? Пришлите аккаунт, скажу честно, что нужно именно вам. Нужна очная встреча, тоже пишите.",
-        "en": "Prices are per month and exclude ad spend. Not sure which fits? Send your account and I'll tell you honestly which one you need. Happy to meet in person too.",
-        "ar": "الأسعار شهرية ولا تشمل ميزانية الإعلانات. لا تعرف أيها يناسبك؟ أرسل حسابك وسأقول لك بصراحة ما الذي تحتاجه. ويسعدني اللقاء شخصياً أيضاً."
+        "ru": "Цены за месяц, без рекламного бюджета. Не знаете, что выбрать? Пришлите аккаунт - скажу честно, что нужно именно вам.",
+        "en": "Prices are per month and exclude ad spend. Not sure which fits? Send your account - I'll tell you honestly which one you need.",
+        "ar": "الأسعار شهرية ولا تشمل ميزانية الإعلانات. لا تعرف أيها يناسبك؟ أرسل حسابك وسأقول لك بصراحة ما الذي تحتاجه."
       },
       "per": {
         "ru": "в месяц",

@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# pr.lede / pr.note intentionally absent: Ailina removed the prepayment and
+# in-person meeting lines, they were for one client's quote, not the site.
 T = {
 "p1.for": (
  "Полная ответственность за соцсети: контент, график, публикация. Вы не заходите в процесс.",
@@ -65,10 +67,4 @@ T = {
           "Marketing budget allocation and ROI tracking",
           "توزيع ميزانية التسويق ومتابعة العائد على الاستثمار"),
 
-"pr.lede": ("Только по предоплате. Период выбираете сами: неделя, две недели или месяц. Рекламный бюджет оплачивается отдельно, напрямую площадке.",
-            "Prepaid only. You choose the period: a week, two weeks or a month. Ad budget is paid separately, directly to the platform.",
-            "بالدفع المسبق فقط. أنت تختار المدة: أسبوع أو أسبوعان أو شهر. ميزانية الإعلانات تُدفع منفصلة ومباشرة للمنصة."),
-"pr.note": ("Цены за месяц, без рекламного бюджета. Не знаете, что выбрать? Пришлите аккаунт, скажу честно, что нужно именно вам. Нужна очная встреча, тоже пишите.",
-            "Prices are per month and exclude ad spend. Not sure which fits? Send your account and I'll tell you honestly which one you need. Happy to meet in person too.",
-            "الأسعار شهرية ولا تشمل ميزانية الإعلانات. لا تعرف أيها يناسبك؟ أرسل حسابك وسأقول لك بصراحة ما الذي تحتاجه. ويسعدني اللقاء شخصياً أيضاً."),
 }
